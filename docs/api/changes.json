@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-11-30-google-privacy",
+    "service": "google",
+    "service_name": "Google",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://policies.google.com/privacy?hl=en",
+    "detected_at": "2026-11-30T11:37:36+00:00",
+    "flags": [
+      {
+        "tag": "location",
+        "label": "Location",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 7,
+      "added_words": 41,
+      "removed_words": 46
+    },
+    "headline": "Google rewrote its Privacy Policy — new wording on your location",
+    "summary": "41 words added and 46 removed across 7 sections. New wording touches: Location. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "location"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/google/privacy.md",
+    "page": "c/2026-11-30-google-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-11-30-google-privacy.html"
+  },
+  {
     "id": "2026-11-29-snapchat-privacy",
     "service": "snapchat",
     "service_name": "Snapchat",

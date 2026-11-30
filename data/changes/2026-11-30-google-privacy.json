@@ -1,0 +1,98 @@
+{
+  "id": "2026-11-30-google-privacy",
+  "service": "google",
+  "service_name": "Google",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policies.google.com/privacy?hl=en",
+  "detected_at": "2026-11-30T11:37:36+00:00",
+  "flags": [
+    {
+      "tag": "location",
+      "label": "Location",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 7,
+    "added_words": 41,
+    "removed_words": 46
+  },
+  "headline": "Google rewrote its Privacy Policy — new wording on your location",
+  "summary": "41 words added and 46 removed across 7 sections. New wording touches: Location. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "location"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "You can use our services in a variety of ways to manage your privacy. For example, you can sign up for a Google Account if you want to create and manage content like emails and photos, or see more relevant search results. And you can use many Google services when you’re signed out or without creating an account at all, like searching on Google or watching YouTube videos. You can also choose to browse the web in a private mode, like Chrome Incognito mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google account and how we use it."
+      ],
+      "new": [
+        "You can use our services in a variety of ways to manage your privacy. For example, you can sign up for a Google Account if you want to create and manage content like emails and photos, or see more relevant search results. And you can use many Google services when you’re signed out or without creating an account at all, like searching on Google or watching YouTube videos. You can also choose to browse the web in a private mode, like Chrome Incognito mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- Activity on Google services, such as from your searches or places you label like home or work"
+      ],
+      "new": [
+        "- Activity on Google services, such as from your searches",
+        "- Places you label like home or work"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "We use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content, and search results. For example, Security Checkup provides security tips adapted to how you use Google products. And, depending on your available settings, Google Play could use information like apps you’ve already installed and videos you’ve watched on YouTube to suggest new apps you might like. You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use, such as Google Photos and Workspace apps like Gmail and Drive, in order to provide you with a more personalized experience, subject to the policies and settings of the accessing service. For example, Search may process some of the data that you allow Search to access to personalize content, including ads."
+      ],
+      "new": [
+        "We use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content and search results. For example, Security Checkup provides security tips adapted to how you use Google products. And, depending on your available settings, Google Play could use information like apps you’ve already installed and videos you’ve watched on YouTube to suggest new apps you might like. You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use, such as Google Photos and Workspace apps like Gmail and Drive, in order to provide you with a more personalized experience, subject to the policies and settings of the accessing service. For example, Search may process some of the data that you allow Search to access to personalize content, including ads."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services are saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services is saved with Web & App Activity in your Google Account and used to improve Google services."
+      ],
+      "new": [
+        "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services, such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "For example, if you’re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.",
+        "In some cases, depending on your personalization settings like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches."
+      ],
+      "new": [
+        "For example, if you’re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.",
+        "In some cases, depending on your personalization settings like Search Services Personalization, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "For example, when you’re signed in to your Google Account and have the Personalized Recommendations in Search services control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. Learn more about Personalized Recommendations in Search services. You may also get customized search results even when you’re signed out. If you don’t want this level of search customization, you can search and browse privately or turn off signed-out search customization."
+      ],
+      "new": [
+        "For example, when you’re signed in to your Google Account and have the Search Services Personalization control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. You can learn more here. You may also get customized search results even when you’re signed out. If you don’t want this level of search customization, you can search and browse privately or turn off signed-out search customization."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Personalized Recommendations in Search services setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+      ],
+      "new": [
+        "- The Google app can use data that you have saved in other Google products to personalize your experience, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Search Services Personalization setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+      ]
+    }
+  ]
+}
