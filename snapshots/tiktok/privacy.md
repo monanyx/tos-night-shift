@@ -201,3 +201,6 @@ You can also contact us at the following postal address.
 - **For users in the European Economic Area and Switzerland**: TikTok Technology Limited, 10 Earlsfort Terrace, Dublin, D02 T380, Ireland.
 - **For users in Switzerland, our appointed representative is:** TikTok Switzerland GmbH, Talacker 41, 8001, Zürich, Switzerland.
 - **For users in the United Kingdom**: TikTok Information Technologies UK Limited, Kaleidoscope, 4 Lindsey Street, London, EC1A 9HP, United Kingdom.
+{"slardarClient":"slardarClient","bid":"tiktok\_article\_legal","env":"production","disableInit":true,"plugins":{"fmp":{"renderType":"SSR"},"tti":true,"performance":{"fp":true,"fcp":true,"fid":true,"mpfid":true,"lcp":true,"cls":true,"longtask":true},"jsError":{"onerror":true,"onunhandledrejection":true}},"sdkUrl":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js","domain":"https://mon16-normal-useast5.tiktokv.us","pluginPathPrefix":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins","pid":"legal"}
+{"region":"US-TTP","locale":"en","isCookieBannerDisabled":false}
+{"state":{},"config":{"url":"https://www.tiktok.com/api/legal-pages"}}
