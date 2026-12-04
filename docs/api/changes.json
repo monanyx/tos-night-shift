@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-04-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2026-12-04T03:18:11+00:00",
+    "flags": [
+      {
+        "tag": "arbitration",
+        "label": "Arbitration / no lawsuits",
+        "hits": 2
+      }
+    ],
+    "stats": {
+      "hunks": 49,
+      "added_words": 568,
+      "removed_words": 2599
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on your right to sue",
+    "summary": "568 words added and 2599 removed across 49 sections. New wording touches: Arbitration / no lawsuits. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Arbitration, Class-Action Waiver and Jury Waiver",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "arbitration"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2026-12-04-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-04-snapchat-terms.html"
+  },
+  {
+    "id": "2026-12-04-snapchat-privacy",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://values.snap.com/privacy/privacy-policy",
+    "detected_at": "2026-12-04T03:18:11+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 18,
+      "added_words": 0,
+      "removed_words": 84
+    },
+    "headline": "Snapchat edited its Privacy Policy",
+    "summary": "0 words added and 84 removed across 18 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/privacy.md",
+    "page": "c/2026-12-04-snapchat-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-04-snapchat-privacy.html"
+  },
+  {
     "id": "2026-12-03-instagram-terms",
     "service": "instagram",
     "service_name": "Instagram",
