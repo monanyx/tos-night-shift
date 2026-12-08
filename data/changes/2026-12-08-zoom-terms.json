@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-08-zoom-terms",
+  "service": "zoom",
+  "service_name": "Zoom",
+  "doc": "terms",
+  "doc_label": "Terms of Service",
+  "url": "https://www.zoom.com/en/trust/terms/",
+  "detected_at": "2026-12-08T13:15:30+00:00",
+  "flags": [
+    {
+      "tag": "ai-training",
+      "label": "AI training",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 3,
+    "added_words": 212,
+    "removed_words": 21
+  },
+  "headline": "Zoom rewrote its Terms of Service — new wording on AI training",
+  "summary": "212 words added and 21 removed across 3 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models, unless authorized through your account settings.",
+  "receipt_side": "new",
+  "sideeye": 2,
+  "tags": [
+    "ai-training"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "**Effective Date: August 11, 2023**"
+      ],
+      "new": [
+        "**Effective Date: December 7, 2026**"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models.**"
+      ],
+      "new": [
+        "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models, unless authorized through your account settings. To learn more, please refer to the Terms of Service Update Notes.**"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Terms of Service Update Notes**:",
+        "Updates to Section 10 to clarify Zoom’s data usage practices, narrow the scope of Zoom’s licenses and clarify that Zoom does not use audio, video or chat Customer Content to train its artificial intelligence models."
+      ],
+      "new": [
+        "**Terms of Service Update Notes (December 2026):**",
+        "Introduces a forthcoming setting that governs optional model training related to Zoom Virtual Agent (ZVA) and Zoom Contact Center (ZCC). If a customer consents, data from ZVA and ZCC (but not from Zoom Workplace products such as Meetings or Chat) can be used to improve Zoom AI models. To enable training, customers need to first enroll during sign-up or renewal. Customers will then receive a training setting in their administrative portal, which they can turn off or back on at any time. When turned off, data collection stops and no further data is collected. Data will only be used to improve Zoom AI models, not third-party models. These improvements, including to speech recognition, may benefit ZVA, ZCC, and other Zoom services. Personal data will be redacted before training. What's not changing: Zoom is not training on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG), or Zoom for Defense (ZfD) platforms. For Zoom Workplace (including Meetings), ZfG and ZfD, it remains the case that Zoom does not use any customer audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models. To learn more, please click here."
+      ]
+    }
+  ]
+}

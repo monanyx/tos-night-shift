@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-08-zoom-privacy",
+  "service": "zoom",
+  "service_name": "Zoom",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
+  "detected_at": "2026-12-08T13:15:30+00:00",
+  "flags": [
+    {
+      "tag": "ai-training",
+      "label": "AI training",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 10,
+    "added_words": 380,
+    "removed_words": 504
+  },
+  "headline": "Zoom rewrote its Privacy Policy — new wording on AI training",
+  "summary": "380 words added and 504 removed across 10 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings.",
+  "receipt_side": "new",
+  "sideeye": 3,
+  "tags": [
+    "ai-training"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "Last updated: September 17, 2026"
+      ],
+      "new": [
+        "Last updated: December 7, 2026"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Limited Information from Zoom Email and Calendar Services:** “Zoom Email” refers to Zoom’s native email service and emails sent from Zoom’s native email service. Zoom Email is designed to be end-to-end encrypted by Zoom by default for emails sent and received directly between active Zoom Email users. Support for end-to-end encryption requires Zoom Email users to have added a device to their Zoom Email account with the associated email address and to use a supported Zoom client. When an email is end-to-end encrypted, only the users, and, depending on their settings, account owners, or designated account administrators control the encryption key and therefore access to the email content, including body text, subject line, attachments and custom labels applied to messages by users in their inboxes. Emails sent to or received from non-Zoom Email users are encrypted after the email is sent or received from Zoom’s servers, if the Zoom Email user chooses to send them with encryption. In all cases, Zoom does have access to email metadata used for basic email delivery—specifically, email addresses in the from, to, cc, and bcc fields, time, mimeID, and the number and size of attachments. From use of Zoom’s native calendar service, Zoom receives information regarding meeting invitations, body text, sender and recipients, and other calendar information.",
+        "- **Content from Third-Party Integrations:** Account owners and/or their licensed end users can access emails, calendars, files and other information from third-party services through their Zoom client, if they choose to integrate them. This information is not end-to-end encrypted by Zoom, but Zoom employees do not access the contents of third-party-service email, calendar entries, files or other information, unless authorized to, or required for legal, safety, security or support purposes. If account owners and/or their licensed end users integrate their third-party emails, calendars, files and/or other information with products and services offered or powered by Zoom, then Zoom may collect or process Customer Content and email, calendar, files and other information, including content, headers, titles, and metadata, from such third-party services.",
+        "- **Communications with Zoom:** Information about, and contents of, your communications with Zoom, including relating to support questions, website virtual chats, your account, feedback provided by users to Zoom about Zoom’s products and services (which is owned by Zoom), and other inquiries.",
+        "- **Information from Partners**: Zoom obtains information about account owners and their users from third-party companies, such as market data enrichment services, including information about an account owner’s company size or industry, contact information, or activity of certain enterprise domains. Zoom may also obtain information from third-party advertising partners that deliver ads displayed on Zoom products and services, such as whether you clicked on an ad they showed you."
+      ],
+      "new": [
+        "- **Limited Information from Zoom Email and Calendar Services:** From use of Zoom’s native email service and emails sent from Zoom’s native email service, Zoom processes email content and metadata for email delivery. From use of Zoom’s native calendar service, Zoom processes information regarding meeting invitations, body text, sender and recipients, and other calendar information.",
+        "- **Content from Third-Party Integrations:** Account owners and/or their licensed end users can access information from third-party services through Zoom. If account owners and/or their licensed end users use Zoom services that require data from third-party services, then Zoom may collect or process data and metadata, from such third-party services, including through the third-party services’ webpages.",
+        "- **Communications with Zoom:** Information about, and contents of, your communications with Zoom, such as support questions, website virtual chats, your account, feedback provided by users to Zoom about Zoom’s products and services (which is owned by Zoom), and other inquiries.",
+        "- **Information from Third Parties**: Zoom obtains information about individuals and organizations from our partners, resellers, and other third-party sources. This information may relate to account owners and their users, prospects, and business contacts. It may include information such as account owner's company size or industry, contact information, or activity of certain enterprise domains. Zoom may also obtain information from third-party advertising partners that deliver ads displayed on Zoom products and services, such as whether you clicked on an ad they showed you."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards), unless authorized by the account owner hosting the Zoom product or service where the Customer Content was generated, or as required for legal, safety, security or support purposes. **Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models.**"
+      ],
+      "new": [
+        "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards), unless authorized by the account owner hosting the Zoom product or service where the Customer Content was generated, or as required for legal, safety, security or support purposes."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models.**"
+      ],
+      "new": [
+        "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings. To learn more, please refer to the Privacy Statement Update Notes.**"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Authentication, Integrity, Security, and Safety:** To authenticate accounts and activity, detect, investigate, and prevent malicious conduct, fraudulent activity or unsafe experiences, address security threats, protect public safety, and secure Zoom products and services. Zoom uses advanced tools to automatically scan certain types of content such as virtual backgrounds, profile images, incoming emails to Zoom’s native email service from someone who is not a Zoom Email user, and files uploaded or exchanged through chat, for the purpose detecting and preventing violations of our terms or policies and illegal or other harmful activity."
+      ],
+      "new": [
+        "- **Authentication, Integrity, Security, and Safety:** To authenticate accounts and activity, detect, investigate, and prevent malicious conduct, fraudulent activity or unsafe experiences, address security threats, protect public safety, and secure Zoom products and services, Zoom uses advanced tools to automatically scan content for the purpose of detecting and preventing violations of our terms or policies and illegal or other harmful activity."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Account Owner:** An account owner is the organization or individual that signs up for a Zoom account. Typically, an account owner designates one or more people (called an “administrator”) to manage their account and can grant privileges to users on the account. Depending on their license with Zoom, the account owner can authorize additional users on their account, and the account owner can create and/or access the profile information for all users on their account. The account owner and their users can invite others (including guests not on their account and unlicensed participants) to meetings or webinars hosted on their account. Zoom gives account owners controls and features that they can use to determine whether certain types of content, such as recordings or Zoom Team Chat messages, can be created or sent, and what third-party apps can be used, for meetings and webinars hosted on their account. Depending on their settings, account owners and the users they designate can access personal data for participants who join meetings and webinars on their account or send messages to users on their account. Account owners may also be able to determine what information Zoom and others can access and use. Specifically, account owners may have access to:"
+      ],
+      "new": [
+        "- **Account Owner:** An account owner is the organization or individual that signs up for a Zoom account. Typically, an account owner designates one or more people (called an “administrator”) to manage their account and can grant privileges to users on the account. Depending on their license with Zoom, the account owner can authorize additional users on their account, and the account owner can create and/or access the profile information for all users on their account. The account owner and their users can invite others (including guests not on their account and unlicensed participants) to meetings or webinars hosted on their account. Zoom gives account owners controls and features that they can use to determine whether certain types of content, such as recordings or Zoom Team Chat messages, can be created or sent, and what third-party apps can be used, for meetings and webinars hosted on their account. Depending on their settings, account owners and the users they designate can access personal data for participants who join meetings and webinars on their account or send messages to users on their account. Account owners may also be able to determine what information Zoom and others can access and use. Specifically, account owners and their designated administrators may have access to:"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Product Usage:** Information about how users and their devices interact with their account, which may include who sent messages to their users in chat, email addresses, IP addresses, device information, and other information about who joined meetings or webinars on their account, whether their users viewed or downloaded a recording, how long participants participated in their meetings, the time a message was sent, information about integrations, and other usage information and feedback metrics."
+      ],
+      "new": [
+        "- **Product Usage:** Information about how users and their devices interact with their account, which may include who sent messages to their users in chat, email addresses, IP addresses, device information, and other information about who joined meetings or webinars on their account, whether their users viewed or downloaded a recording, how long participants participated in their meetings, the time a message was sent, information about integrations, and other usage information, including activity logs and AI credits, and feedback metrics."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Other Collaborative Feature Content (e.g., Zoom Email, Zoom Calendar, Zoom Docs, Clips, Whiteboard, Notes, Polls, Q&A, Feedback):** Depending on their settings, account owners and designated account administrators can access content hosted on their account. For example, depending on their settings, account owners and designated account administrators can access email and calendar content sent to and from users on their Zoom Email or Zoom Calendar accounts, even if those Zoom Emails are encrypted. In addition, account owners can see information about who provided responses to their polls, Q&A, or post-meeting or webinar feedback requests, including name and contact information, together with the responses or feedback, unless responses are submitted anonymously."
+      ],
+      "new": [
+        "- **Other Collaborative Feature Content:** Depending on their settings, account owners and designated account administrators can access content hosted on their account."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Zoom Email, Calendar and Zoom Team Chat Recipients:** Recipients of Zoom Emails and Zoom Calendar invites can see, save, and share your email and calendar content with others, including by sharing emails to Zoom Team Chat. If a recipient shares encrypted content with others, for example, by sharing an encrypted Zoom Email to Zoom Team Chat, or forwarding an encrypted Zoom Email to a third-party recipient without a Zoom Email account, the shared or forwarded content will not be end-to-end encrypted by Zoom. Recipients of Zoom Team Chats can see your messages, reactions, emojis, and related content, including content from Zoom Emails, Zoom Calendar, and emails from third-party services integrated in the Zoom client, that you or a third-party choose to share to Zoom Team Chat, and in-meeting messages that participants send that are synced with Zoom Team Chat through dedicated meeting group chats. Depending on the account owner’s settings, Zoom Team Chat recipients may record, save, or share your messages."
+      ],
+      "new": [
+        "- **Zoom Email, Calendar and Zoom Team Chat Recipients:** Recipients of Zoom Emails and Zoom Calendar invites can see, save, and share your email and calendar content with others, including by sharing emails to Zoom Team Chat. Recipients of Zoom Team Chats can see your messages, reactions, emojis, and related content, including content from Zoom Emails, Zoom Calendar, and emails from third-party services integrated in the Zoom client, that you or a third-party choose to share to Zoom Team Chat, and in-meeting messages that participants send that are synced with Zoom Team Chat through dedicated meeting group chats. Depending on the account owner’s settings, Zoom Team Chat recipients may record, save, or share your messages."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Privacy Statement Update Notes (September 17, 2026):**",
+        "- Clarify that this Privacy Statement does not cover sales of business contact data, which may occur through our Zoom Common Room offering (see the Zoom Common Room Privacy Statement for details)."
+      ],
+      "new": [
+        "**Privacy Statement Update Notes (December 7, 2026):**",
+        "\\- Introduces a forthcoming setting that governs optional model training related to Zoom Virtual Agent (ZVA) and Zoom Contact Center (ZCC). If a customer consents, data from ZVA and ZCC (but not from Zoom Workplace products such as Meetings or Chat) can be used to improve Zoom AI models. To enable training, customers need to first enroll during sign-up or renewal. Customers will then receive a training setting in their administrative portal, which they can turn off or back on at any time. When turned off, data collection stops and no further data is collected. Data will only be used to improve Zoom AI models, not third-party models. These improvements, including to speech recognition, may benefit ZVA, ZCC, and other Zoom services. Personal data will be redacted before training.",
+        "What's not changing: Zoom is not training on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG), or Zoom for Defense (ZfD) platforms. For Zoom Workplace (including Meetings), ZfG and ZfD, it remains the case that Zoom does not use any customer audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models. To learn more, please click here",
+        "\\- Simplifies description of Zoom Mail without changing data handling. See Zoom Support Article for technical details",
+        "\\- Removes specific examples of third-party data integrations while maintaining existing scope of language",
+        "\\- Clarifies that information obtained from third parties may include business contact data",
+        "\\- Simplifies description, while maintaining existing scope, of content subject to automatic scanning to help prevent violations of Zoom's terms and policies and illegal or other harmful activity",
+        "\\- Updates product usage data examples to include activity logs and AI credits"
+      ]
+    }
+  ]
+}

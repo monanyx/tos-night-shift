@@ -1,5 +1,125 @@
 [
   {
+    "id": "2026-12-08-zoom-terms",
+    "service": "zoom",
+    "service_name": "Zoom",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://www.zoom.com/en/trust/terms/",
+    "detected_at": "2026-12-08T13:15:30+00:00",
+    "flags": [
+      {
+        "tag": "ai-training",
+        "label": "AI training",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 3,
+      "added_words": 212,
+      "removed_words": 21
+    },
+    "headline": "Zoom rewrote its Terms of Service — new wording on AI training",
+    "summary": "212 words added and 21 removed across 3 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models, unless authorized through your account settings.",
+    "receipt_side": "new",
+    "sideeye": 2,
+    "tags": [
+      "ai-training"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/zoom/terms.md",
+    "page": "c/2026-12-08-zoom-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-08-zoom-terms.html"
+  },
+  {
+    "id": "2026-12-08-zoom-privacy",
+    "service": "zoom",
+    "service_name": "Zoom",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
+    "detected_at": "2026-12-08T13:15:30+00:00",
+    "flags": [
+      {
+        "tag": "ai-training",
+        "label": "AI training",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 10,
+      "added_words": 380,
+      "removed_words": 504
+    },
+    "headline": "Zoom rewrote its Privacy Policy — new wording on AI training",
+    "summary": "380 words added and 504 removed across 10 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models, unless authorized through your account settings.",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "ai-training"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/zoom/privacy.md",
+    "page": "c/2026-12-08-zoom-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-08-zoom-privacy.html"
+  },
+  {
+    "id": "2026-12-08-temu-terms",
+    "service": "temu",
+    "service_name": "Temu",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://www.temu.com/terms-of-use.html",
+    "detected_at": "2026-12-08T13:15:30+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 1,
+      "added_words": 0,
+      "removed_words": 12
+    },
+    "headline": "Temu edited its Terms of Service",
+    "summary": "0 words added and 12 removed across 1 section. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/temu/terms.md",
+    "page": "c/2026-12-08-temu-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-08-temu-terms.html"
+  },
+  {
+    "id": "2026-12-08-temu-privacy",
+    "service": "temu",
+    "service_name": "Temu",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://www.temu.com/privacy-and-cookie-policy.html",
+    "detected_at": "2026-12-08T13:15:30+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 1,
+      "added_words": 0,
+      "removed_words": 11
+    },
+    "headline": "Temu edited its Privacy Policy",
+    "summary": "0 words added and 11 removed across 1 section. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/temu/privacy.md",
+    "page": "c/2026-12-08-temu-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-08-temu-privacy.html"
+  },
+  {
     "id": "2026-12-07-temu-terms",
     "service": "temu",
     "service_name": "Temu",
