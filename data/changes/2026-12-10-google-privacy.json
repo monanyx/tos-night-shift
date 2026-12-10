@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-10-google-privacy",
+  "service": "google",
+  "service_name": "Google",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policies.google.com/privacy?hl=en",
+  "detected_at": "2026-12-10T16:53:30+00:00",
+  "flags": [
+    {
+      "tag": "data-sharing",
+      "label": "Data sharing",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 9,
+    "added_words": 125,
+    "removed_words": 38
+  },
+  "headline": "Google rewrote its Privacy Policy — new wording on sharing your data",
+  "summary": "125 words added and 38 removed across 9 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising.",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "data-sharing"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf."
+      ],
+      "new": [
+        "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf. We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services."
+      ],
+      "new": [
+        "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymize your information before using it for these purposes."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information."
+      ],
+      "new": [
+        "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- Protect against harm to the rights, property or safety of Google, our users, or the public."
+      ],
+      "new": [
+        "- Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Internet, network, and other activity information** such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity."
+      ],
+      "new": [
+        "**Internet, network, and other activity information** such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity or other unique identifiers); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Third parties with your consent**, such as services that integrate with Google’s services. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information."
+      ],
+      "new": [
+        "**Third parties with your consent**, such as services that integrate with Google’s services, or for advertising on certain YouTube content where you direct us. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process. Learn more in our Transparency Report."
+      ],
+      "new": [
+        "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our data disclosure policies."
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Louisiana Data Privacy Act",
+        "- Oklahoma Senate Bill 546"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### violations",
+        "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material."
+      ]
+    }
+  ]
+}

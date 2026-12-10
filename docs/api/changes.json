@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-10-google-privacy",
+    "service": "google",
+    "service_name": "Google",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://policies.google.com/privacy?hl=en",
+    "detected_at": "2026-12-10T16:53:30+00:00",
+    "flags": [
+      {
+        "tag": "data-sharing",
+        "label": "Data sharing",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 9,
+      "added_words": 125,
+      "removed_words": 38
+    },
+    "headline": "Google rewrote its Privacy Policy — new wording on sharing your data",
+    "summary": "125 words added and 38 removed across 9 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising.",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "data-sharing"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/google/privacy.md",
+    "page": "c/2026-12-10-google-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-10-google-privacy.html"
+  },
+  {
     "id": "2026-12-09-openai-terms",
     "service": "openai",
     "service_name": "OpenAI (ChatGPT)",
