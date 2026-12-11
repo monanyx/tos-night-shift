@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-11-tiktok-privacy",
+  "service": "tiktok",
+  "service_name": "TikTok",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.tiktok.com/legal/page/eea/privacy-policy/en",
+  "detected_at": "2026-12-11T18:18:58+00:00",
+  "flags": [],
+  "stats": {
+    "hunks": 1,
+    "added_words": 1,
+    "removed_words": 1
+  },
+  "headline": "TikTok edited its Privacy Policy",
+  "summary": "1 words added and 1 removed across 1 section. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}",
+  "receipt_side": "new",
+  "sideeye": 0,
+  "tags": [
+    "other"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+      ],
+      "new": [
+        "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+      ]
+    }
+  ]
+}
