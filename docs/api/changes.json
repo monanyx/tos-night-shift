@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-14-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2026-12-14T17:28:14+00:00",
+    "flags": [
+      {
+        "tag": "arbitration",
+        "label": "Arbitration / no lawsuits",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 37,
+      "added_words": 2783,
+      "removed_words": 4814
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on your right to sue",
+    "summary": "2783 words added and 4814 removed across 37 sections. New wording touches: Arbitration / no lawsuits. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Arbitration, Class-Action Waiver and Jury Waiver",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "arbitration"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2026-12-14-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-14-snapchat-terms.html"
+  },
+  {
     "id": "2026-12-13-tiktok-privacy",
     "service": "tiktok",
     "service_name": "TikTok",
