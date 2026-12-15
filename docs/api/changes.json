@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-15-tiktok-terms",
+    "service": "tiktok",
+    "service_name": "TikTok",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://www.tiktok.com/legal/page/eea/terms-of-service/en",
+    "detected_at": "2026-12-15T21:42:35+00:00",
+    "flags": [
+      {
+        "tag": "ai-training",
+        "label": "AI training",
+        "hits": 4
+      },
+      {
+        "tag": "content-license",
+        "label": "Rights to your content",
+        "hits": 1
+      },
+      {
+        "tag": "account-termination",
+        "label": "Kicking you out",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 43,
+      "added_words": 1037,
+      "removed_words": 771
+    },
+    "headline": "TikTok rewrote its Terms of Service — new wording on AI training, rights to your content and more",
+    "summary": "1037 words added and 771 removed across 43 sections. New wording touches: AI training, Rights to your content, Kicking you out. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "If we reasonably suspect that you do not meet the applicable minimum age requirements for the Platform or any feature, or that you are allowing someone who does not meet those requirements to use your account or any feature, we …",
+    "receipt_side": "new",
+    "sideeye": 5,
+    "tags": [
+      "ai-training",
+      "content-license",
+      "account-termination"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/tiktok/terms.md",
+    "page": "c/2026-12-15-tiktok-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-15-tiktok-terms.html"
+  },
+  {
+    "id": "2026-12-15-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2026-12-15T21:42:35+00:00",
+    "flags": [
+      {
+        "tag": "retention",
+        "label": "How long they keep it",
+        "hits": 2
+      },
+      {
+        "tag": "minors",
+        "label": "Kids & teens",
+        "hits": 1
+      },
+      {
+        "tag": "account-termination",
+        "label": "Kicking you out",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 37,
+      "added_words": 4829,
+      "removed_words": 2798
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on how long they keep your data, kids and teens and more",
+    "summary": "4829 words added and 2798 removed across 37 sections. New wording touches: How long they keep it, Kids & teens, Kicking you out. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Our Services are not directed to children under the age of 13 or those below the applicable minimum age at which you may use the Services in your state, province, or country if older than 13.",
+    "receipt_side": "new",
+    "sideeye": 4,
+    "tags": [
+      "retention",
+      "minors",
+      "account-termination"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2026-12-15-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-15-snapchat-terms.html"
+  },
+  {
     "id": "2026-12-14-snapchat-terms",
     "service": "snapchat",
     "service_name": "Snapchat",
