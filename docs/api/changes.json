@@ -1,5 +1,89 @@
 [
   {
+    "id": "2026-12-17-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2026-12-17T08:28:44+00:00",
+    "flags": [
+      {
+        "tag": "retention",
+        "label": "How long they keep it",
+        "hits": 2
+      },
+      {
+        "tag": "minors",
+        "label": "Kids & teens",
+        "hits": 1
+      },
+      {
+        "tag": "account-termination",
+        "label": "Kicking you out",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 37,
+      "added_words": 4829,
+      "removed_words": 2798
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on how long they keep your data, kids and teens and more",
+    "summary": "4829 words added and 2798 removed across 37 sections. New wording touches: How long they keep it, Kids & teens, Kicking you out. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Our Services are not directed to children under the age of 13 or those below the applicable minimum age at which you may use the Services in your state, province, or country if older than 13.",
+    "receipt_side": "new",
+    "sideeye": 4,
+    "tags": [
+      "retention",
+      "minors",
+      "account-termination"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2026-12-17-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-17-snapchat-terms.html"
+  },
+  {
+    "id": "2026-12-17-openai-privacy",
+    "service": "openai",
+    "service_name": "OpenAI (ChatGPT)",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://openai.com/policies/privacy-policy/",
+    "detected_at": "2026-12-17T08:28:44+00:00",
+    "flags": [
+      {
+        "tag": "minors",
+        "label": "Kids & teens",
+        "hits": 1
+      },
+      {
+        "tag": "retention",
+        "label": "How long they keep it",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 12,
+      "added_words": 59,
+      "removed_words": 0
+    },
+    "headline": "OpenAI (ChatGPT) rewrote its Privacy Policy — new wording on kids and teens and how long they keep your data",
+    "summary": "59 words added and 0 removed across 12 sections. New wording touches: Kids & teens, How long they keep it. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Retention",
+    "receipt_side": "new",
+    "sideeye": 2,
+    "tags": [
+      "minors",
+      "retention"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/openai/privacy.md",
+    "page": "c/2026-12-17-openai-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-17-openai-privacy.html"
+  },
+  {
     "id": "2026-12-16-snapchat-terms",
     "service": "snapchat",
     "service_name": "Snapchat",

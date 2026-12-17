@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-17-openai-privacy",
+  "service": "openai",
+  "service_name": "OpenAI (ChatGPT)",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://openai.com/policies/privacy-policy/",
+  "detected_at": "2026-12-17T08:28:44+00:00",
+  "flags": [
+    {
+      "tag": "minors",
+      "label": "Kids & teens",
+      "hits": 1
+    },
+    {
+      "tag": "retention",
+      "label": "How long they keep it",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 12,
+    "added_words": 59,
+    "removed_words": 0
+  },
+  "headline": "OpenAI (ChatGPT) rewrote its Privacy Policy — new wording on kids and teens and how long they keep your data",
+  "summary": "59 words added and 0 removed across 12 sections. New wording touches: Kids & teens, How long they keep it. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "Retention",
+  "receipt_side": "new",
+  "sideeye": 2,
+  "tags": [
+    "minors",
+    "retention"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 1. Personal Data we collect"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 2. How we use Personal Data"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 3. Disclosure of Personal Data"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 4. Retention"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 5. Data controls"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 6. Your rights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 7. Children"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 8. Security"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 9. Additional U.S. state disclosures"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 10. Changes to the privacy policy"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 11. Data controller"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## 12. How to contact us"
+      ]
+    }
+  ]
+}
