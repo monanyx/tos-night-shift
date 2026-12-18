@@ -1,5 +1,107 @@
 [
   {
+    "id": "2026-12-18-x-terms",
+    "service": "x",
+    "service_name": "X (Twitter)",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://x.com/en/tos",
+    "detected_at": "2026-12-18T08:18:41+00:00",
+    "flags": [
+      {
+        "tag": "arbitration",
+        "label": "Arbitration / no lawsuits",
+        "hits": 5
+      },
+      {
+        "tag": "ai-training",
+        "label": "AI training",
+        "hits": 3
+      },
+      {
+        "tag": "content-license",
+        "label": "Rights to your content",
+        "hits": 3
+      },
+      {
+        "tag": "account-termination",
+        "label": "Kicking you out",
+        "hits": 3
+      },
+      {
+        "tag": "payments",
+        "label": "Money",
+        "hits": 3
+      },
+      {
+        "tag": "minors",
+        "label": "Kids & teens",
+        "hits": 2
+      },
+      {
+        "tag": "retention",
+        "label": "How long they keep it",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 28,
+      "added_words": 10639,
+      "removed_words": 37
+    },
+    "headline": "X (Twitter) rewrote its Terms of Service — new wording on your right to sue, AI training and more",
+    "summary": "10639 words added and 37 removed across 28 sections. New wording touches: Arbitration / no lawsuits, AI training, Rights to your content, Kicking you out, Money, Kids & teens, How long they keep it. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "- **To the extent permitted by applicable law, you agree to waive any right to bring a class action or other representative action.**",
+    "receipt_side": "new",
+    "sideeye": 5,
+    "tags": [
+      "arbitration",
+      "ai-training",
+      "content-license",
+      "account-termination",
+      "payments",
+      "minors",
+      "retention"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/x/terms.md",
+    "page": "c/2026-12-18-x-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-18-x-terms.html"
+  },
+  {
+    "id": "2026-12-18-x-privacy",
+    "service": "x",
+    "service_name": "X (Twitter)",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://x.com/en/privacy",
+    "detected_at": "2026-12-18T08:18:41+00:00",
+    "flags": [
+      {
+        "tag": "data-sharing",
+        "label": "Data sharing",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 32,
+      "added_words": 224,
+      "removed_words": 137
+    },
+    "headline": "X (Twitter) rewrote its Privacy Policy — new wording on sharing your data",
+    "summary": "224 words added and 137 removed across 32 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Third-party collaborators.** Depending on your settings, or if you decide to share your data, we may share or disclose your information with third parties.",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "data-sharing"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/x/privacy.md",
+    "page": "c/2026-12-18-x-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-18-x-privacy.html"
+  },
+  {
     "id": "2026-12-17-snapchat-terms",
     "service": "snapchat",
     "service_name": "Snapchat",

@@ -1,0 +1,397 @@
+{
+  "id": "2026-12-18-x-privacy",
+  "service": "x",
+  "service_name": "X (Twitter)",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://x.com/en/privacy",
+  "detected_at": "2026-12-18T08:18:41+00:00",
+  "flags": [
+    {
+      "tag": "data-sharing",
+      "label": "Data sharing",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 32,
+    "added_words": 224,
+    "removed_words": 137
+  },
+  "headline": "X (Twitter) rewrote its Privacy Policy — new wording on sharing your data",
+  "summary": "224 words added and 137 removed across 32 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Third-party collaborators.** Depending on your settings, or if you decide to share your data, we may share or disclose your information with third parties.",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "data-sharing"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "# X Privacy Policy",
+        "**Effective: January 15, 2026**",
+        "## Before you scroll, read this"
+      ],
+      "new": [
+        "# >x\\< Privacy Policy",
+        "Effective: January 15, 2026",
+        "Download PDF",
+        "### Before you scroll, read this"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 1. Information We Collect"
+      ],
+      "new": [
+        "###### >x\\< is a public platform",
+        "**Learn what’s viewable & searchable**",
+        "###### We collect some data",
+        "about you",
+        "###### Affiliate services may have their own policies",
+        "###### We use your data to make >x\\< better",
+        "**Learn how we make your info work**",
+        "###### You can control your experience",
+        "**Learn how to update your settings**",
+        "###### If you have questions about how we use data, just ask",
+        "### 1. Information We Collect"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**1.1 Information you provide us.**"
+      ],
+      "new": [
+        "##### 1.1 Information you provide us"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Professional Accounts.** If you create a <u>Professional Account</u>, you also need to provide us with a professional category, and may provide us with other information, including street address, contact email address, and contact phone number, all of which will always be public."
+      ],
+      "new": [
+        "- **Professional Accounts.** If you create a Professional Account, you also need to provide us with a professional category, and may provide us with other information, including street address, contact email address, and contact phone number, all of which will always be public."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Preferences.** When you set your preferences using your <u>settings</u>, we collect that information so that we can respect your preferences."
+      ],
+      "new": [
+        "- **Preferences.** When you set your preferences using your settings, we collect that information so that we can respect your preferences."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**1.2 Information we collect when you use X.**"
+      ],
+      "new": [
+        "##### 1.2 Information we collect when you use >x\\<"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- How you interact with others on the platform, such as people you follow and people who follow you, metadata related to <u>Encrypted Messages</u>, and when you use <u>Direct Messages</u>, including the contents of the messages, the recipients, and date and time of messages."
+      ],
+      "new": [
+        "- How you interact with others on the platform, such as people you follow and people who follow you, metadata related to Encrypted Messages, and when you use Direct Messages, including the contents of the messages, the recipients, and date and time of messages."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Cookies and similar technologies.** Like many websites, we use cookies and similar technologies to collect additional website usage data and to operate our services. Cookies are not required for many parts of our products and services such as searching and looking at public profiles. You can learn more about how we use cookies and similar technologies <u>here</u>."
+      ],
+      "new": [
+        "**Cookies and similar technologies.** Like many websites, we use cookies and similar technologies to collect additional website usage data and to operate our services. Cookies are not required for many parts of our products and services such as searching and looking at public profiles. You can learn more about how we use cookies and similar technologies here."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**1.3 Information we receive from third parties.**"
+      ],
+      "new": [
+        "##### 1.3 Information we receive from third parties"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Other third parties, account connections, and integrations.** We may receive information about you from third parties who are not our ad partners, such as other X users, developers, and partners who help us evaluate the safety and quality of content on our platform, our <u>corporate affiliates</u>, and other services you link to your X account. You may choose to connect your X account to your account on another service, and that other service may send us information about your account on that service.",
+        "## 2. How We Use Information",
+        "Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it’s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always <u>contact us</u>. Here we go:",
+        "**2.1 Operate, improve, and personalize our services.**",
+        "We use the information we collect to provide and operate X products and services. We also use the information we collect to improve and personalize our products and services so that you have a better experience on X, including by showing you more relevant content and ads, suggesting people and topics to follow, enabling and helping you discover <u>affiliates</u>, third-party apps, and services. We may use the information we collect and publicly available information to help train our machine learning or artificial intelligence models for the purposes outlined in this policy."
+      ],
+      "new": [
+        "**Other third parties, account connections, and integrations.** We may receive information about you from third parties who are not our ad partners, such as other X users, developers, and partners who help us evaluate the safety and quality of content on our platform, our corporate affiliates, and other services you link to your X account. You may choose to connect your X account to your account on another service, and that other service may send us information about your account on that service.",
+        "### 2. How We Use Information",
+        "Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it’s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always contact us. Here we go:",
+        "##### 2.1 Operate, improve, and personalize our services",
+        "We use the information we collect to provide and operate X products and services. We also use the information we collect to improve and personalize our products and services so that you have a better experience on X, including by showing you more relevant content and ads, suggesting people and topics to follow, enabling and helping you discover affiliates, third-party apps, and services. We may use the information we collect and publicly available information to help train our machine learning or artificial intelligence models for the purposes outlined in this policy."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "We use your information to provide our advertising and sponsored content services subject to your <u>settings</u>, which helps make ads on X more relevant to you. We also use this information to measure the effectiveness of ads and to help recognize your devices to serve you ads on and off of X. Some of our ad partners also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you, as described elsewhere in our Privacy Policy.",
+        "**2.2 Foster safety and security.**"
+      ],
+      "new": [
+        "We use your information to provide our advertising and sponsored content services subject to your settings, which helps make ads on X more relevant to you. We also use this information to measure the effectiveness of ads and to help recognize your devices to serve you ads on and off of X. Some of our ad partners also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you, as described elsewhere in our Privacy Policy.",
+        "##### 2.2 Foster safety and security"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**2.3 Measure, analyze and make our services better.**"
+      ],
+      "new": [
+        "##### 2.3 Measure, analyze and make our services better"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**2.4 Communicate with you about our services.**"
+      ],
+      "new": [
+        "##### 2.4 Communicate with you about our services"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**2.5 Research.**"
+      ],
+      "new": [
+        "##### 2.5 Research"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 3. Sharing Information"
+      ],
+      "new": [
+        "### 3. Sharing Information"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**3.1 When you post and share.**",
+        "**With the general public**. You are directing us to disclose that information as broadly as possible. X content, including your profile information (e.g., name/pseudonym, username, profile pictures), is available for viewing by the general public. The public does not need to be signed in to view some content on X. They may also find X content off of X: for example, from search query results on Internet search engines or videos downloaded and reshared elsewhere (depending on your <u>settings</u>).",
+        "**With other X users.** Depending on your <u>settings</u>, and based on the X products and services you use, we share:"
+      ],
+      "new": [
+        "##### 3.1 When you post and share",
+        "**With the general public**. You are directing us to disclose that information as broadly as possible. X content, including your profile information (e.g., name/pseudonym, username, profile pictures), is available for viewing by the general public. The public does not need to be signed in to view some content on X. They may also find X content off of X: for example, from search query results on Internet search engines or videos downloaded and reshared elsewhere (depending on your settings).",
+        "**With other X users.** Depending on your settings, and based on the X products and services you use, we share:"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- Content you send to a specific X user, such as through <u>Direct Messages</u>. Please keep in mind that if you’ve shared information like Direct Messages or protected posts with someone else who accesses X through a third-party service, the information may be shared with the third-party service.",
+        "**With partners.** Depending on your <u>settings</u>, we also provide certain third parties with information to help us offer or operate our products and services. You can learn more about these partnerships in our <u>Help Center</u>. You can control whether X shares your personal information with these partners by using the “Data sharing with business partners” option in your <u>Privacy and Safety settings</u>. (This setting does not control sharing described elsewhere in this Privacy Policy, such as when we share information with our service providers, or through partnerships other than as described in this <u>Help Center</u> article.)",
+        "**3.2 With third parties and third-party integrations.**",
+        "**With service providers.** We may share your information with our <u>service providers</u> that perform functions and provide services on our behalf, including payment services providers who facilitate payments; service providers that host our various blogs and wikis; service providers that help us understand the use of our services; applicant tracking system providers to send and receive applicant and job data to potential employers; service providers supporting age assurance solutions; and those that provide fraud detection services."
+      ],
+      "new": [
+        "- Content you send to a specific X user, such as through Direct Messages. Please keep in mind that if you’ve shared information like Direct Messages or protected posts with someone else who accesses X through a third-party service, the information may be shared with the third-party service.",
+        "**With partners.** Depending on your settings, we also provide certain third parties with information to help us offer or operate our products and services. You can learn more about these partnerships in our Help Center. You can control whether X shares your personal information with these partners by using the “Data sharing with business partners” option in your Privacy and Safety settings. (This setting does not control sharing described elsewhere in this Privacy Policy, such as when we share information with our service providers, or through partnerships other than as described in this Help Center article.)",
+        "##### 3.2 With third parties and third-party integrations",
+        "**With service providers.** We may share your information with our service providers that perform functions and provide services on our behalf, including payment services providers who facilitate payments; service providers that host our various blogs and wikis; service providers that help us understand the use of our services; applicant tracking system providers to send and receive applicant and job data to potential employers; service providers supporting age assurance solutions; and those that provide fraud detection services."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**Third-party content and integrations.** We share or disclose your information with your consent or at your direction, such as when you <u>authorize a third-party web client or application</u> to access your account or when you direct us to share your feedback with a business. Similarly, to improve your experience, we work with third-party partners to display their video content on X or to allow cross-platform sharing. When you watch or otherwise interact with content from our video or cross-platform sharing partners, they may receive and process your personal information as described in their privacy policies. For video content, you can adjust your <u>autoplay settings</u> if you prefer that content not to play automatically.",
+        "**Third-party collaborators.** Depending on your <u>settings</u>, or if you decide to share your data, we may share or disclose your information with third parties. If you do not opt out, in some instances the recipients of the information may use it for their own independent purposes in addition to those stated in X’s Privacy Policy, including, for example, to train their artificial intelligence models, whether generative or otherwise.",
+        "**Through our APIs.** We use technology like <u>APIs</u> and embeds to make public X information available to websites, apps, and others for their use, for example, displaying posts on a news website or analyzing what people say on X. We generally make this content available in limited quantities for free and charge licensing fees for large-scale access. We have <u>standard terms</u> that govern how this information can be used, and a compliance program to enforce these terms. But these individuals and companies are not affiliated with X, and their offerings may not reflect updates you make on X. For more information about how we make public data on X available to the world, visit <u>https://developer.x.com</u>.",
+        "**3.3 When required by law, to prevent harm, or in the public interest.**"
+      ],
+      "new": [
+        "**Third-party content and integrations.** We share or disclose your information with your consent or at your direction, such as when you authorize a third-party web client or application to access your account or when you direct us to share your feedback with a business. Similarly, to improve your experience, we work with third-party partners to display their video content on X or to allow cross-platform sharing. When you watch or otherwise interact with content from our video or cross-platform sharing partners, they may receive and process your personal information as described in their privacy policies. For video content, you can adjust your autoplay settings if you prefer that content not to play automatically.",
+        "**Third-party collaborators.** Depending on your settings, or if you decide to share your data, we may share or disclose your information with third parties. If you do not opt out, in some instances the recipients of the information may use it for their own independent purposes in addition to those stated in X’s Privacy Policy, including, for example, to train their artificial intelligence models, whether generative or otherwise.",
+        "**Through our APIs.** We use technology like APIs and embeds to make public X information available to websites, apps, and others for their use, for example, displaying posts on a news website or analyzing what people say on X. We generally make this content available in limited quantities for free and charge licensing fees for large-scale access. We have standard terms that govern how this information can be used, and a compliance program to enforce these terms. But these individuals and companies are not affiliated with X, and their offerings may not reflect updates you make on X. For more information about how we make public data on X available to the world, visit https://developer.x.com.",
+        "##### 3.3 When required by law, to prevent harm, or in the public interest"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- comply with a law, regulation, <u>legal process, or governmental request</u>;"
+      ],
+      "new": [
+        "- comply with a law, regulation, legal process, or governmental request;"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- explain why we have removed content or accounts from our services (e.g., for a violation of <u>our Rules</u>);"
+      ],
+      "new": [
+        "- explain why we have removed content or accounts from our services (e.g., for a violation of our Rules);"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**3.4 With our affiliates.**",
+        "We may share information amongst our <u>affiliates</u> to provide our products and services.",
+        "**3.5 As a result of a change in ownership.**"
+      ],
+      "new": [
+        "##### 3.4 With our affiliates",
+        "We may share information amongst our affiliates to provide our products and services.",
+        "##### 3.5 As a result of a change in ownership"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 4. How Long We Keep Information"
+      ],
+      "new": [
+        "### 4. How Long We Keep Information"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- We generally collect device information, location information, inferred identity information and log information using cookies. We keep cookies and information collected using cookies for up to 13 months. You can learn more about how we use cookies and similar technologies <u>here</u>."
+      ],
+      "new": [
+        "- We generally collect device information, location information, inferred identity information and log information using cookies. We keep cookies and information collected using cookies for up to 13 months. You can learn more about how we use cookies and similar technologies here."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **To comply with a law, regulation, legal process, or governmental request.** Including in order to adhere to a legally appropriate preservation request made by law enforcement. You can read more about law enforcement access <u>here</u>."
+      ],
+      "new": [
+        "- **To comply with a law, regulation, legal process, or governmental request.** Including in order to adhere to a legally appropriate preservation request made by law enforcement. You can read more about law enforcement access here."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Remember public content can exist elsewhere even after it is removed from X. For example, search engines and other third parties may retain copies of your posts longer, based upon their own privacy policies, even after they are deleted or expire on X. You can read more about search visibility <u>here</u>.",
+        "## 5. Take Control",
+        "**5.1 Access, correction, and portability.**",
+        "You can access, correct, or modify the information you provided to us by editing your profile and adjusting your account <u>settings</u>.",
+        "- You can learn more about the information we have collected or inferred about you in <u>Your X Data</u> and request access to additional information <u>here</u>.",
+        "- You can download a copy of your information, such as your posts, by following the instructions <u>here</u>."
+      ],
+      "new": [
+        "Remember public content can exist elsewhere even after it is removed from X. For example, search engines and other third parties may retain copies of your posts longer, based upon their own privacy policies, even after they are deleted or expire on X. You can read more about search visibility here.",
+        "### 5. Take Control",
+        "##### 5.1 Access, correction, and portability",
+        "You can access, correct, or modify the information you provided to us by editing your profile and adjusting your account settings.",
+        "- You can learn more about the information we have collected or inferred about you in Your X Data and request access to additional information here.",
+        "- You can download a copy of your information, such as your posts, by following the instructions here."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**5.2 Deleting your information.**",
+        "If you follow the instructions <u>here</u>, your account will be deactivated and your data will be queued for deletion. When deactivated, your X account, including your display name, username, and public profile, will no longer be viewable on X.com, X for iOS, and X for Android. For up to 30 days after deactivation it is still possible to restore your X account if it was accidentally or wrongfully deactivated.",
+        "**5.3 Objecting to, restricting, or withdrawing your consent.**",
+        "You can manage your privacy settings and other account features <u>here</u>. If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a <u>Space</u> is recorded, or whether <u>videos you upload</u> are downloadable by others.",
+        "**5.4 Authorized agent requests.**"
+      ],
+      "new": [
+        "##### 5.2 Deleting your information",
+        "If you follow the instructions here, your account will be deactivated and your data will be queued for deletion. When deactivated, your X account, including your display name, username, and public profile, will no longer be viewable on X.com, X for iOS, and X for Android. For up to 30 days after deactivation it is still possible to restore your X account if it was accidentally or wrongfully deactivated.",
+        "##### 5.3 Objecting to, restricting, or withdrawing your consent",
+        "You can manage your privacy settings and other account features here. If you change your settings it may take some time for your choices to be fully reflected throughout our systems. You may also notice changes in your X experience or limitations in your ability to access certain features depending on the settings you’ve adjusted. You may also manage additional settings when interacting with certain content and features on different parts of the platform, such as whether a Space is recorded, or whether videos you upload are downloadable by others.",
+        "##### 5.4 Authorized agent requests"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 6. Your Rights And Ours"
+      ],
+      "new": [
+        "### 6. Your Rights And Ours"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "**6.1 We have specific legal bases to use your information.**",
+        "X has carefully considered the legal reasons it is permitted to collect, use, share and otherwise process your information. If you want to dig in to learn more and better understand the nuances, we’d encourage you to check out <u>this additional information about data processing</u>. And no, we don’t sell your personal information.",
+        "**6.2 We move your data to make X work for you.**"
+      ],
+      "new": [
+        "##### 6.1 We have specific legal bases to use your information",
+        "X has carefully considered the legal reasons it is permitted to collect, use, share and otherwise process your information. If you want to dig in to learn more and better understand the nuances, we’d encourage you to check out this additional information about data processing. And no, we don’t sell your personal information.",
+        "##### 6.2 We move your data to make >x\\< work for you"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "We also use data centers and cloud providers, and engage <u>our affiliates</u> and third-party partners and <u>service providers</u> located in many parts of the world to help us provide our services. Before we move data between countries we look at the risks that may be presented to the data and rely on <u>standard contractual clauses</u> (SCCs), where applicable, to ensure your data rights are protected. To request a copy of the SCCs, please contact us <u>here</u>. If data will be shared with a third party, we require them to maintain the same protections over your data that we provide directly.",
+        "X is a <u>participant</u> in the EU-US Data Privacy Framework (DPF), the Swiss-US DPF and the UK Extension to the EU-US DPF. X complies with the DPF Principles for all its processing of personal data received from the European Union, Switzerland and the UK, in reliance on the EU-US DPF, Swiss-US DPF and UK Extension to the EU-US DPF, respectively. If you have an inquiry or complaint related to our participation in the DPF, please contact us <u>here</u>. As part of our participation in the DPF, if you have a dispute with us about our adherence to the DPF Principles, we will seek to resolve it through our internal complaint resolution process, alternatively through the US-based independent dispute resolution body <u>JAMS</u>, and under certain conditions, through the DPF Arbitration Process following the procedures and subject to the conditions described in <u>Annex 1</u> to the DPF Principles. DPF participants are subject to the investigatory and enforcement powers of the US Federal Trade Commission and other authorized statutory bodies. Under certain circumstances, participants may be liable for the transfer of personal data from the EU, Switzerland and the UK to third parties outside the EU, Switzerland and the UK. Learn more about the EU-US DPF, the Swiss-US DPF and the UK Extension to the EU-US DPF <u>here</u>.",
+        "## 7. X's Audience",
+        "Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your <u>parent or guardian to do so on your behalf</u>). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us <u>here</u>. If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens <u>here</u>.",
+        "## 8. Changes To This Privacy Policy"
+      ],
+      "new": [
+        "We also use data centers and cloud providers, and engage our affiliates and third-party partners and service providers located in many parts of the world to help us provide our services. Before we move data between countries we look at the risks that may be presented to the data and rely on standard contractual clauses (SCCs), where applicable, to ensure your data rights are protected. To request a copy of the SCCs, please contact us here. If data will be shared with a third party, we require them to maintain the same protections over your data that we provide directly.",
+        "X is a participant in the EU-US Data Privacy Framework (DPF), the Swiss-US DPF and the UK Extension to the EU-US DPF. X complies with the DPF Principles for all its processing of personal data received from the European Union, Switzerland and the UK, in reliance on the EU-US DPF, Swiss-US DPF and UK Extension to the EU-US DPF, respectively. If you have an inquiry or complaint related to our participation in the DPF, please contact us here. As part of our participation in the DPF, if you have a dispute with us about our adherence to the DPF Principles, we will seek to resolve it through our internal complaint resolution process, alternatively through the US-based independent dispute resolution body JAMS, and under certain conditions, through the DPF Arbitration Process following the procedures and subject to the conditions described in Annex 1 to the DPF Principles. DPF participants are subject to the investigatory and enforcement powers of the US Federal Trade Commission and other authorized statutory bodies. Under certain circumstances, participants may be liable for the transfer of personal data from the EU, Switzerland and the UK to third parties outside the EU, Switzerland and the UK. Learn more about the EU-US DPF, the Swiss-US DPF and the UK Extension to the EU-US DPF here.",
+        "### 7. >x\\<'s Audience",
+        "Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf). We do not knowingly collect personal information from children under 13. If you become aware that your child has provided us with personal information without your consent, please contact us here. If we become aware that a child under 13 has provided us with personal information, we take steps to remove such information and terminate the child’s account. You can find additional resources for parents and teens here.",
+        "### 8. Changes To This Privacy Policy"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 9. General"
+      ],
+      "new": [
+        "### 9. General"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## 10. How To Contact X",
+        "We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our <u>Privacy Policy Inquiries</u> page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available <u>here</u>. Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available <u>here</u>. For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available <u>here</u>."
+      ],
+      "new": [
+        "### 10. How To Contact >x\\<",
+        "We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our Privacy Policy Inquiries page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available here. Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available here. For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available here."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "If you wish to raise a concern about our <u>data processing practices</u>, you have the right to do so with your local supervisory authority. If you live in the European Union, you may contact X Internet Unlimited Company’s lead supervisory authority, the Irish Data Protection Commission, using the <u>contact details</u> listed on their website."
+      ],
+      "new": [
+        "If you wish to raise a concern about our data processing practices, you have the right to do so with your local supervisory authority. If you live in the European Union, you may contact X Internet Unlimited Company’s lead supervisory authority, the Irish Data Protection Commission, using the contact details listed on their website."
+      ]
+    }
+  ]
+}
