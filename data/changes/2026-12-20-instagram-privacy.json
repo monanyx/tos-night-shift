@@ -1,0 +1,491 @@
+{
+  "id": "2026-12-20-instagram-privacy",
+  "service": "instagram",
+  "service_name": "Instagram",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://privacycenter.instagram.com/policy",
+  "detected_at": "2026-12-20T08:12:36+00:00",
+  "flags": [
+    {
+      "tag": "tracking",
+      "label": "Tracking",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 51,
+    "added_words": 1945,
+    "removed_words": 0
+  },
+  "headline": "Instagram rewrote its Privacy Policy — new wording on tracking",
+  "summary": "1945 words added and 0 removed across 51 sections. New wording touches: Tracking. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "- Information from cookies and similar technologies",
+  "receipt_side": "new",
+  "sideeye": 2,
+  "tags": [
+    "tracking"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "## Privacy Policy"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Highlights"
+      ],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Take control",
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "### Highlights"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:",
+        "- Content you create, like posts, comments or audio",
+        "- Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+        "- Metadata about content and messages, subject to applicable law",
+        "- Interactions with our features that are part of AI at Meta and related metadata. For example, information like content and messages you or others exchange with these features",
+        "- Types of content you view or interact with, and how you interact with it",
+        "- Apps and features you use, and what actions you take in them",
+        "- Purchases or other transactions you make",
+        "- Hashtags you use",
+        "- The time, frequency and duration of your activities on our Products"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "For WhatsApp users, learn more about what information is shared with Meta."
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:",
+        "- Content you create, like posts, comments or audio",
+        "- Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+        "- Metadata about content and messages, subject to applicable law",
+        "- Interactions with our features that are part of AI at Meta and related metadata. For example, information like content and messages you or others exchange with these features",
+        "- Types of content you view or interact with, and how you interact with it",
+        "- Apps and features you use, and what actions you take in them",
+        "- Purchases or other transactions you make",
+        "- Hashtags you use",
+        "- The time, frequency and duration of your activities on our Products",
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users'",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:",
+        "- Content you create, like posts, comments or audio",
+        "- Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+        "- Metadata about content and messages, subject to applicable law",
+        "- Interactions with our features that are part of AI at Meta and related metadata. For example, information like content and messages you or others exchange with these features",
+        "- Types of content you view or interact with, and how you interact with it",
+        "- Apps and features you use, and what actions you take in them",
+        "- Purchases or other transactions you make",
+        "- Hashtags you use",
+        "- The time, frequency and duration of your activities on our Products",
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:",
+        "- Content you create, like posts, comments or audio",
+        "- Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+        "- Metadata about content and messages, subject to applicable law",
+        "- Interactions with our features that are part of AI at Meta and related metadata. For example, information like content and messages you or others exchange with these features",
+        "- Types of content you view or interact with, and how you interact with it",
+        "- Apps and features you use, and what actions you take in them",
+        "- Purchases or other transactions you make",
+        "- Hashtags you use",
+        "- The time, frequency and duration of your activities on our Products",
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Why and how we process your information:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Information categories we use (see 'What Information do we collect?' for more detail on each information category). The actual information we use depends on your factual circumstances, but could include any of the following:"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Content you create, like posts, comments or audio",
+        "- Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features",
+        "- Messages you send and receive, including their content, subject to applicable law",
+        "- Metadata about content and messages, subject to applicable law",
+        "- Interactions with our features that are part of AI at Meta and related metadata. For example, information like content and messages you or others exchange with these features",
+        "- Types of content you view or interact with, and how you interact with it",
+        "- Apps and features you use, and what actions you take in them",
+        "- Purchases or other transactions you make, including truncated credit card information",
+        "- Hashtags you use",
+        "- The time, frequency and duration of your activities on our Products",
+        "- Your photo or video selfie if you provide it when you contact us for account support",
+        "- Device characteristics and device software",
+        "- What you’re doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)",
+        "- Identifiers that tell your device apart from other users’",
+        "- Device signals",
+        "- Information you’ve shared through your device settings",
+        "- Location-related information",
+        "- Information about the network you connect your device to, including your IP address",
+        "- Information from cookies and similar technologies"
+      ]
+    }
+  ]
+}
