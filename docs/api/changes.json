@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-21-x-terms",
+    "service": "x",
+    "service_name": "X (Twitter)",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://x.com/en/tos",
+    "detected_at": "2026-12-21T08:57:03+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 1,
+      "added_words": 5,
+      "removed_words": 2
+    },
+    "headline": "X (Twitter) edited its Terms of Service",
+    "summary": "5 words added and 2 removed across 1 section. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Pre-Filing Notice and Informal Dispute Resolution.** Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written notice of dispute (“Notice of Dispute”).",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/x/terms.md",
+    "page": "c/2026-12-21-x-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-21-x-terms.html"
+  },
+  {
     "id": "2026-12-20-instagram-privacy",
     "service": "instagram",
     "service_name": "Instagram",

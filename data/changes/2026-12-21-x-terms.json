@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-21-x-terms",
+  "service": "x",
+  "service_name": "X (Twitter)",
+  "doc": "terms",
+  "doc_label": "Terms of Service",
+  "url": "https://x.com/en/tos",
+  "detected_at": "2026-12-21T08:57:03+00:00",
+  "flags": [],
+  "stats": {
+    "hunks": 1,
+    "added_words": 5,
+    "removed_words": 2
+  },
+  "headline": "X (Twitter) edited its Terms of Service",
+  "summary": "5 words added and 2 removed across 1 section. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Pre-Filing Notice and Informal Dispute Resolution.** Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written notice of dispute (“Notice of Dispute”).",
+  "receipt_side": "new",
+  "sideeye": 0,
+  "tags": [
+    "other"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "**Pre-Filing Notice and Informal Dispute Resolution.** Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written Notice of Dispute. Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA; any Notice of Dispute to you will be sent to the email address or physical address associated with your account (or, if none, the most recent contact information we have on file for you). The Notice of Dispute must include: (a) the claimant’s full name, physical address, email address, and any username or account information associated with the Service; (b) a description of the nature and factual basis of the claim or dispute; and (c) the specific relief sought, including any monetary amount. The Notice of Dispute must be personally signed by the claimant (if an individual) or by an authorized representative (for SpaceX Super Intelligence). After receipt of a complete Notice of Dispute, you and we agree to negotiate in good faith for sixty (60) days to try to resolve the dispute informally. During that sixty (60) day period, if either party requests, the parties shall hold an individualized telephone or videoconference to discuss the dispute; each party’s counsel may participate in the conference, and the claimant shall also participate personally if requested. Any applicable statutes of limitations (including the limitations periods in this Section 6) and any arbitration filing-fee deadlines shall be tolled while the parties engage in this informal dispute-resolution process. Completing this sixty (60) day notice and informal dispute-resolution process is a condition precedent to initiating arbitration. If either party initiates arbitration without first satisfying this condition precedent, a court of competent jurisdiction may enforce it (including by enjoining the filing or prosecution of an arbitration demand), and in any Mass Arbitration the JAMS Process Administrator may also determine whether this condition precedent has been met and how to proceed if it has not."
+      ],
+      "new": [
+        "**Pre-Filing Notice and Informal Dispute Resolution.** Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written notice of dispute (“Notice of Dispute”). Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA; any Notice of Dispute to you will be sent to the email address or physical address associated with your account (or, if none, the most recent contact information we have on file for you). The Notice of Dispute must include: (a) the claimant’s full name, physical address, email address, and any username or account information associated with the Service; (b) a description of the nature and factual basis of the claim or dispute; and (c) the specific relief sought, including any monetary amount. The Notice of Dispute must be personally signed by the claimant (if an individual) or by an authorized representative (for SpaceX Super Intelligence). After receipt of a complete Notice of Dispute, you and we agree to negotiate in good faith for sixty (60) days to try to resolve the dispute informally. During that sixty (60) day period, if either party requests, the parties shall hold an individualized telephone or videoconference to discuss the dispute; each party’s counsel may participate in the conference, and the claimant shall also participate personally if requested. Any applicable statutes of limitations (including the limitations periods in this Section 6) and any arbitration filing-fee deadlines shall be tolled while the parties engage in this informal dispute-resolution process. Completing this sixty (60) day notice and informal dispute-resolution process is a condition precedent to initiating arbitration. If either party initiates arbitration without first satisfying this condition precedent, a court of competent jurisdiction may enforce it (including by enjoining the filing or prosecution of an arbitration demand), and in any Mass Arbitration the JAMS Process Administrator may also determine whether this condition precedent has been met and how to proceed if it has not."
+      ]
+    }
+  ]
+}
