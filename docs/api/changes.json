@@ -1,5 +1,38 @@
 [
   {
+    "id": "2026-12-22-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2026-12-22T08:56:46+00:00",
+    "flags": [
+      {
+        "tag": "arbitration",
+        "label": "Arbitration / no lawsuits",
+        "hits": 2
+      }
+    ],
+    "stats": {
+      "hunks": 48,
+      "added_words": 470,
+      "removed_words": 2501
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on your right to sue",
+    "summary": "470 words added and 2501 removed across 48 sections. New wording touches: Arbitration / no lawsuits. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Arbitration, Class-Action Waiver and Jury Waiver",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "arbitration"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2026-12-22-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-22-snapchat-terms.html"
+  },
+  {
     "id": "2026-12-21-x-terms",
     "service": "x",
     "service_name": "X (Twitter)",
