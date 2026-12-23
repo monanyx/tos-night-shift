@@ -1558,13 +1558,18 @@ Bahasa Melayu - Malaysia
 Čeština – Česká republika
 Dansk - Danmark
 Deutsch – Deutschland
+Eesti Keel - Eesti
 Español - España
 Español - México
 Farsi
 Français - France
 Hrvatski – Hrvatska
+Irish
 Italiano - Italia
+Latviešu valoda - Latvija
+Lietuvių (Lietuva)
 Magyar – Magyarország
+Maltese
 Nederlands - Nederland
 Norwegian Bokmål
 Polski (Polska)
@@ -1572,6 +1577,7 @@ Português - Brasil
 Português - Portugal
 Română - România
 Slovenčina - Slovensko
+Slovenščina - Slovenija
 Suomi – Suomi
 Svenska – Sverige
 Tagalog
@@ -1606,13 +1612,18 @@ Bahasa Melayu - Malaysia
 Čeština – Česká republika
 Dansk - Danmark
 Deutsch – Deutschland
+Eesti Keel - Eesti
 Español - España
 Español - México
 Farsi
 Français - France
 Hrvatski – Hrvatska
+Irish
 Italiano - Italia
+Latviešu valoda - Latvija
+Lietuvių (Lietuva)
 Magyar – Magyarország
+Maltese
 Nederlands - Nederland
 Norwegian Bokmål
 Polski (Polska)
@@ -1620,6 +1631,7 @@ Português - Brasil
 Português - Portugal
 Română - România
 Slovenčina - Slovensko
+Slovenščina - Slovenija
 Suomi – Suomi
 Svenska – Sverige
 Tagalog
