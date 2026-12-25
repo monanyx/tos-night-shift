@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-25-snapchat-privacy",
+  "service": "snapchat",
+  "service_name": "Snapchat",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://values.snap.com/privacy/privacy-policy",
+  "detected_at": "2026-12-25T09:03:24+00:00",
+  "flags": [],
+  "stats": {
+    "hunks": 16,
+    "added_words": 744,
+    "removed_words": 660
+  },
+  "headline": "Snapchat edited its Privacy Policy",
+  "summary": "744 words added and 660 removed across 16 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Information You Provide**",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "other"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Information You Provide**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Information We Generate When You Use Our Services**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Data We Receive From Others**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Other Information, With Your Permission**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Keep Things Up & Running (i.e., operate, deliver, and maintain our Services)**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Personalize Your Experience & Give Context**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Provide Relevant Ads**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Develop & Improve Features, Algorithms & Machine Learning Models**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Analytics**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Research**",
+        "We conduct research to better understand general consumer interests, trends, and how our Services are used by you and others in our community. This information, along with analytics (as we described above), helps us understand more about our community and about how our Services fit into the lives of those in our community. We also engage in research and development to develop new techniques and technologies (e.g., new <u>machine learning models</u> or hardware, such as SPECS). The results of our research are sometimes used in features on Snapchat, and we sometimes publish papers about things like overall behaviors and consumer trends (which will only have aggregated data across our user base, and not contain any of your <u>private content and communications</u> or personal information about you specifically).",
+        "**Enhance the Safety & Security of Our Services**",
+        "We use your information to enhance the safety and security of our Services, verify Snapchatter identity or age, and prevent fraud or other unauthorized or illegal activity. For example, we provide two-factor authentication to help protect your account and can send you email or text messages if we notice any suspicious activity. We also scan URLs sent on Snapchat to see if that webpage is potentially harmful, and can give you a warning about it.",
+        "We may use automated tools to detect potential violations of our Terms or Community Guidelines including harmful or unlawful activity and confirm age-appropriate use. These tools may use signals such as account, device, usage, and content-related information described in this Policy.",
+        "**Contacting You**",
+        "Sometimes we’ll get in touch with you to promote new or existing features. This includes sending Snapchatters communications through Snapchat, email, SMS, or other messaging platforms, where permitted. For example, we may use the Snapchat app, email, SMS, or other messaging platforms to share information about our Services and promotional offers that we think may interest you.",
+        "Other times, we need to communicate with you to provide information, alerts, or to send messages our users ask us to deliver at their request. This may include sending communications through Snapchat, email, SMS, or other messaging platforms, where permitted, to deliver account status updates, security alerts, and Chat or friending reminders; it may also include fulfilling our user’s request to send invites or Snapchat content to non-Snapchatters.",
+        "**Support**",
+        "When you ask for help, we want to get you support as quickly as possible. In order to provide you, the Snapchatter community, and our business partners with the help needed to resolve issues with our Services, we often need to use the information we have collected to respond.",
+        "**Enforce Our Terms & Policies**",
+        "We use the data we collect to enforce our Terms, policies, and the law. This includes enforcing, investigating, and reporting conduct that violates our Terms, policies, or the law, responding to requests from law enforcement, and complying with legal requirements. For example, when unlawful content is posted on our Services, we may need to enforce our Terms and other policies. In some cases, we may also use or share your information to cooperate with law enforcement requests, escalate safety issues to law enforcement, industry partners, or others, or comply with our legal obligations, including to verify the ages of our users. Check out our Transparency Report to learn more.",
+        "**Other Purposes, With Your Permission**",
+        "Additionally, there may be instances when you interact with our Services that we will ask for your permission to use your information in a new, different, or otherwise specific way."
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Recipients & Reasons for Sharing**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Integrated Partners**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**International Data Transfers**"
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "We conduct research to better understand general consumer interests, trends, and how our Services are used by you and others in our community. This information, along with analytics (as we described above), helps us understand more about our community and about how our Services fit into the lives of those in our community. We also engage in research and development to develop new techniques and technologies (e.g., new <u>machine learning models</u> or hardware, such as SPECS). The results of our research are sometimes used in features on Snapchat, and we sometimes publish papers about things like overall behaviors and consumer trends (which will only have aggregated data across our user base, and not contain any of your <u>private content and communications</u> or personal information about you specifically).",
+        "We use your information to enhance the safety and security of our Services, verify Snapchatter identity or age, and prevent fraud or other unauthorized or illegal activity. For example, we provide two-factor authentication to help protect your account and can send you email or text messages if we notice any suspicious activity. We also scan URLs sent on Snapchat to see if that webpage is potentially harmful, and can give you a warning about it.",
+        "We may use automated tools to detect potential violations of our Terms or Community Guidelines including harmful or unlawful activity and confirm age-appropriate use. These tools may use signals such as account, device, usage, and content-related information described in this Policy.",
+        "Sometimes we’ll get in touch with you to promote new or existing features. This includes sending Snapchatters communications through Snapchat, email, SMS, or other messaging platforms, where permitted. For example, we may use the Snapchat app, email, SMS, or other messaging platforms to share information about our Services and promotional offers that we think may interest you.",
+        "Other times, we need to communicate with you to provide information, alerts, or to send messages our users ask us to deliver at their request. This may include sending communications through Snapchat, email, SMS, or other messaging platforms, where permitted, to deliver account status updates, security alerts, and Chat or friending reminders; it may also include fulfilling our user’s request to send invites or Snapchat content to non-Snapchatters.",
+        "When you ask for help, we want to get you support as quickly as possible. In order to provide you, the Snapchatter community, and our business partners with the help needed to resolve issues with our Services, we often need to use the information we have collected to respond.",
+        "We use the data we collect to enforce our Terms, policies, and the law. This includes enforcing, investigating, and reporting conduct that violates our Terms, policies, or the law, responding to requests from law enforcement, and complying with legal requirements. For example, when unlawful content is posted on our Services, we may need to enforce our Terms and other policies. In some cases, we may also use or share your information to cooperate with law enforcement requests, escalate safety issues to law enforcement, industry partners, or others, or comply with our legal obligations, including to verify the ages of our users. Check out our Transparency Report to learn more.",
+        "Additionally, there may be instances when you interact with our Services that we will ask for your permission to use your information in a new, different, or otherwise specific way."
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "Updates to the Privacy Policy",
+        "*We may update our Privacy Policy from time to time, and will give you a heads up if we make any changes we think you should know about.*",
+        "We may change this Privacy Policy from time to time. But when we do, we’ll let you know one way or another. Sometimes, we’ll let you know by revising the date at the top of the Privacy Policy that’s available on our website and mobile application. Other times, we may provide you with additional notice (such as adding a statement to our websites’ homepages or providing you with an in-app notification)."
+      ],
+      "new": []
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Updates to the Privacy Policy",
+        "*We may update our Privacy Policy from time to time, and will give you a heads up if we make any changes we think you should know about.*",
+        "We may change this Privacy Policy from time to time. But when we do, we’ll let you know one way or another. Sometimes, we’ll let you know by revising the date at the top of the Privacy Policy that’s available on our website and mobile application. Other times, we may provide you with additional notice (such as adding a statement to our websites’ homepages or providing you with an in-app notification)."
+      ]
+    }
+  ]
+}
