@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-28-snapchat-privacy",
+  "service": "snapchat",
+  "service_name": "Snapchat",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://values.snap.com/privacy/privacy-policy",
+  "detected_at": "2026-12-28T09:50:58+00:00",
+  "flags": [],
+  "stats": {
+    "hunks": 19,
+    "added_words": 237,
+    "removed_words": 321
+  },
+  "headline": "Snapchat edited its Privacy Policy",
+  "summary": "237 words added and 321 removed across 19 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "Contact Us",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "other"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "removed",
+      "old": [
+        "**Information You Provide**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Information We Generate When You Use Our Services**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Data We Receive From Others**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Other Information, With Your Permission**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Keep Things Up & Running (i.e., operate, deliver, and maintain our Services)**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Personalize Your Experience & Give Context**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Provide Relevant Ads**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Develop & Improve Features, Algorithms & Machine Learning Models**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Analytics**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Research**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Enhance the Safety & Security of Our Services**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Contacting You**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Support**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Enforce Our Terms & Policies**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Other Purposes, With Your Permission**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Recipients & Reasons for Sharing**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Integrated Partners**",
+        "Our Services may contain content and integrations offered by our integrated partners. Examples include integrations in Lenses, Camera editing tools, and the Map, and third-party developer integrations with our Services. Your information may be provided to the integrated partner through these integrations, as well as to Snap. We are not responsible for how those partners collect or use your information. As always, we encourage you to review the privacy policies of every third-party service that you visit or use, including those third parties you interact with through our Services. You can learn more about our integrations in Snapchat here.",
+        "On iOS we use Apple’s TrueDepth camera to improve the quality of Lenses. Note, however, that this information is used in real time — we don’t store this information on our servers or share it with third parties.",
+        "**International Data Transfers**",
+        "Our Services connect you with your friends around the world. To make that possible, we may collect your personal information from, transfer it to, and store and process it in the United States or other countries outside of where you live. Whenever we share information outside of where you live, we ensure safeguards are in place to protect the data as required by law where you live. If you want to learn more about this, see the Region Specific Information section for more details."
+      ],
+      "new": []
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Contact Us",
+        "Have any questions about the information here or wish to contact our Data Protection Officer (DPO)? You can contact us <u>here</u>."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Contact Us",
+        "Have any questions about the information here or wish to contact our Data Protection Officer (DPO)? You can contact us <u>here</u>."
+      ],
+      "new": [
+        "Our Services may contain content and integrations offered by our integrated partners. Examples include integrations in Lenses, Camera editing tools, and the Map, and third-party developer integrations with our Services. Your information may be provided to the integrated partner through these integrations, as well as to Snap. We are not responsible for how those partners collect or use your information. As always, we encourage you to review the privacy policies of every third-party service that you visit or use, including those third parties you interact with through our Services. You can learn more about our integrations in Snapchat here.",
+        "On iOS we use Apple’s TrueDepth camera to improve the quality of Lenses. Note, however, that this information is used in real time — we don’t store this information on our servers or share it with third parties.",
+        "Our Services connect you with your friends around the world. To make that possible, we may collect your personal information from, transfer it to, and store and process it in the United States or other countries outside of where you live. Whenever we share information outside of where you live, we ensure safeguards are in place to protect the data as required by law where you live. If you want to learn more about this, see the Region Specific Information section for more details."
+      ]
+    }
+  ]
+}
