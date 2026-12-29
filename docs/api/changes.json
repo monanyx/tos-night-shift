@@ -1,5 +1,71 @@
 [
   {
+    "id": "2026-12-29-tiktok-privacy",
+    "service": "tiktok",
+    "service_name": "TikTok",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://www.tiktok.com/legal/page/eea/privacy-policy/en",
+    "detected_at": "2026-12-29T09:38:59+00:00",
+    "flags": [
+      {
+        "tag": "tracking",
+        "label": "Tracking",
+        "hits": 2
+      }
+    ],
+    "stats": {
+      "hunks": 6,
+      "added_words": 257,
+      "removed_words": 3298
+    },
+    "headline": "TikTok rewrote its Privacy Policy — new wording on tracking",
+    "summary": "257 words added and 3298 removed across 6 sections. New wording touches: Tracking. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Cookies**.",
+    "receipt_side": "new",
+    "sideeye": 2,
+    "tags": [
+      "tracking"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/tiktok/privacy.md",
+    "page": "c/2026-12-29-tiktok-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-29-tiktok-privacy.html"
+  },
+  {
+    "id": "2026-12-29-snapchat-privacy",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://values.snap.com/privacy/privacy-policy",
+    "detected_at": "2026-12-29T09:38:59+00:00",
+    "flags": [
+      {
+        "tag": "ai-training",
+        "label": "AI training",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 19,
+      "added_words": 325,
+      "removed_words": 241
+    },
+    "headline": "Snapchat rewrote its Privacy Policy — new wording on AI training",
+    "summary": "325 words added and 241 removed across 19 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "**Develop & Improve Features, Algorithms & Machine Learning Models**",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "ai-training"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/privacy.md",
+    "page": "c/2026-12-29-snapchat-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2026-12-29-snapchat-privacy.html"
+  },
+  {
     "id": "2026-12-28-tiktok-privacy",
     "service": "tiktok",
     "service_name": "TikTok",

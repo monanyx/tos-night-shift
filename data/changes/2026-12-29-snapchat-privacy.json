@@ -1,0 +1,175 @@
+{
+  "id": "2026-12-29-snapchat-privacy",
+  "service": "snapchat",
+  "service_name": "Snapchat",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://values.snap.com/privacy/privacy-policy",
+  "detected_at": "2026-12-29T09:38:59+00:00",
+  "flags": [
+    {
+      "tag": "ai-training",
+      "label": "AI training",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 19,
+    "added_words": 325,
+    "removed_words": 241
+  },
+  "headline": "Snapchat rewrote its Privacy Policy — new wording on AI training",
+  "summary": "325 words added and 241 removed across 19 sections. New wording touches: AI training. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "**Develop & Improve Features, Algorithms & Machine Learning Models**",
+  "receipt_side": "new",
+  "sideeye": 3,
+  "tags": [
+    "ai-training"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Information You Provide**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Information We Generate When You Use Our Services**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Data We Receive From Others**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Other Information, With Your Permission**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Keep Things Up & Running (i.e., operate, deliver, and maintain our Services)**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Personalize Your Experience & Give Context**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Provide Relevant Ads**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Develop & Improve Features, Algorithms & Machine Learning Models**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Analytics**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Research**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Enhance the Safety & Security of Our Services**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Contacting You**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Support**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Enforce Our Terms & Policies**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Other Purposes, With Your Permission**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Recipients & Reasons for Sharing**"
+      ]
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "**Integrated Partners**",
+        "Our Services may contain content and integrations offered by our integrated partners. Examples include integrations in Lenses, Camera editing tools, and the Map, and third-party developer integrations with our Services. Your information may be provided to the integrated partner through these integrations, as well as to Snap. We are not responsible for how those partners collect or use your information. As always, we encourage you to review the privacy policies of every third-party service that you visit or use, including those third parties you interact with through our Services. You can learn more about our integrations in Snapchat here.",
+        "On iOS we use Apple’s TrueDepth camera to improve the quality of Lenses. Note, however, that this information is used in real time — we don’t store this information on our servers or share it with third parties.",
+        "**International Data Transfers**",
+        "Our Services connect you with your friends around the world. To make that possible, we may collect your personal information from, transfer it to, and store and process it in the United States or other countries outside of where you live. Whenever we share information outside of where you live, we ensure safeguards are in place to protect the data as required by law where you live. If you want to learn more about this, see the Region Specific Information section for more details."
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "Contact Us",
+        "Have any questions about the information here or wish to contact our Data Protection Officer (DPO)? You can contact us <u>here</u>."
+      ],
+      "new": []
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "Our Services may contain content and integrations offered by our integrated partners. Examples include integrations in Lenses, Camera editing tools, and the Map, and third-party developer integrations with our Services. Your information may be provided to the integrated partner through these integrations, as well as to Snap. We are not responsible for how those partners collect or use your information. As always, we encourage you to review the privacy policies of every third-party service that you visit or use, including those third parties you interact with through our Services. You can learn more about our integrations in Snapchat here.",
+        "On iOS we use Apple’s TrueDepth camera to improve the quality of Lenses. Note, however, that this information is used in real time — we don’t store this information on our servers or share it with third parties.",
+        "Our Services connect you with your friends around the world. To make that possible, we may collect your personal information from, transfer it to, and store and process it in the United States or other countries outside of where you live. Whenever we share information outside of where you live, we ensure safeguards are in place to protect the data as required by law where you live. If you want to learn more about this, see the Region Specific Information section for more details."
+      ],
+      "new": [
+        "Contact Us",
+        "Have any questions about the information here or wish to contact our Data Protection Officer (DPO)? You can contact us <u>here</u>."
+      ]
+    }
+  ]
+}
