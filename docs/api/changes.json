@@ -1,5 +1,206 @@
 [
   {
+    "id": "2027-01-02-snapchat-terms",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://snap.com/en-US/terms",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [
+      {
+        "tag": "arbitration",
+        "label": "Arbitration / no lawsuits",
+        "hits": 2
+      }
+    ],
+    "stats": {
+      "hunks": 48,
+      "added_words": 193,
+      "removed_words": 2224
+    },
+    "headline": "Snapchat rewrote its Terms of Service — new wording on your right to sue",
+    "summary": "193 words added and 2224 removed across 48 sections. New wording touches: Arbitration / no lawsuits. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Arbitration, Class-Action Waiver and Jury Waiver",
+    "receipt_side": "new",
+    "sideeye": 3,
+    "tags": [
+      "arbitration"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/terms.md",
+    "page": "c/2027-01-02-snapchat-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-snapchat-terms.html"
+  },
+  {
+    "id": "2027-01-02-snapchat-privacy",
+    "service": "snapchat",
+    "service_name": "Snapchat",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://values.snap.com/privacy/privacy-policy",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 15,
+      "added_words": 660,
+      "removed_words": 744
+    },
+    "headline": "Snapchat edited its Privacy Policy",
+    "summary": "660 words added and 744 removed across 15 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "Updates to the Privacy Policy",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/snapchat/privacy.md",
+    "page": "c/2027-01-02-snapchat-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-snapchat-privacy.html"
+  },
+  {
+    "id": "2027-01-02-instagram-terms",
+    "service": "instagram",
+    "service_name": "Instagram",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://help.instagram.com/581066165581870",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 9,
+      "added_words": 126,
+      "removed_words": 779
+    },
+    "headline": "Instagram edited its Terms of Service",
+    "summary": "126 words added and 779 removed across 9 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "These Terms of Use (or “Terms”) govern your access and use of Instagram, except where we expressly state that separate terms (and not these) apply, and provide information about the Instagram Service (the “Service”), outlined below.",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/instagram/terms.md",
+    "page": "c/2027-01-02-instagram-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-instagram-terms.html"
+  },
+  {
+    "id": "2027-01-02-instagram-privacy",
+    "service": "instagram",
+    "service_name": "Instagram",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://privacycenter.instagram.com/policy",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 2,
+      "added_words": 0,
+      "removed_words": 51
+    },
+    "headline": "Instagram edited its Privacy Policy",
+    "summary": "0 words added and 51 removed across 2 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/instagram/privacy.md",
+    "page": "c/2027-01-02-instagram-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-instagram-privacy.html"
+  },
+  {
+    "id": "2027-01-02-facebook-terms",
+    "service": "facebook",
+    "service_name": "Facebook",
+    "doc": "terms",
+    "doc_label": "Terms of Service",
+    "url": "https://www.facebook.com/terms.php",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 6,
+      "added_words": 166,
+      "removed_words": 61
+    },
+    "headline": "Facebook edited its Terms of Service",
+    "summary": "166 words added and 61 removed across 6 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "We work constantly to improve our services and develop new features to make our Products better for you and our community.",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/facebook/terms.md",
+    "page": "c/2027-01-02-facebook-terms.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-facebook-terms.html"
+  },
+  {
+    "id": "2027-01-02-facebook-privacy",
+    "service": "facebook",
+    "service_name": "Facebook",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://www.facebook.com/privacy/policy/",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [],
+    "stats": {
+      "hunks": 2,
+      "added_words": 0,
+      "removed_words": 51
+    },
+    "headline": "Facebook edited its Privacy Policy",
+    "summary": "0 words added and 51 removed across 2 sections. No red-flag keywords in the new text. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "",
+    "receipt_side": "new",
+    "sideeye": 0,
+    "tags": [
+      "other"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/facebook/privacy.md",
+    "page": "c/2027-01-02-facebook-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-facebook-privacy.html"
+  },
+  {
+    "id": "2027-01-02-amazon-privacy",
+    "service": "amazon",
+    "service_name": "Amazon",
+    "doc": "privacy",
+    "doc_label": "Privacy Policy",
+    "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+    "detected_at": "2027-01-02T09:11:54+00:00",
+    "flags": [
+      {
+        "tag": "data-sharing",
+        "label": "Data sharing",
+        "hits": 1
+      }
+    ],
+    "stats": {
+      "hunks": 19,
+      "added_words": 124,
+      "removed_words": 141
+    },
+    "headline": "Amazon rewrote its Privacy Policy — new wording on sharing your data",
+    "summary": "124 words added and 141 removed across 19 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+    "receipt": "You can tell when a third party is involved in your transactions, and we share customers' personal information related to those transactions with that third party.",
+    "receipt_side": "new",
+    "sideeye": 1,
+    "tags": [
+      "data-sharing"
+    ],
+    "summary_source": "radar",
+    "history_url": "https://github.com/monanyx/tos-night-shift/commits/main/snapshots/amazon/privacy.md",
+    "page": "c/2027-01-02-amazon-privacy.html",
+    "abs_url": "https://monanyx.github.io/tos-night-shift/c/2027-01-02-amazon-privacy.html"
+  },
+  {
     "id": "2027-01-01-tiktok-privacy",
     "service": "tiktok",
     "service_name": "TikTok",

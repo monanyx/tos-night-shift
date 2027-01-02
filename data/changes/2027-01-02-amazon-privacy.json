@@ -1,0 +1,291 @@
+{
+  "id": "2027-01-02-amazon-privacy",
+  "service": "amazon",
+  "service_name": "Amazon",
+  "doc": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "detected_at": "2027-01-02T09:11:54+00:00",
+  "flags": [
+    {
+      "tag": "data-sharing",
+      "label": "Data sharing",
+      "hits": 1
+    }
+  ],
+  "stats": {
+    "hunks": 19,
+    "added_words": 124,
+    "removed_words": 141
+  },
+  "headline": "Amazon rewrote its Privacy Policy — new wording on sharing your data",
+  "summary": "124 words added and 141 removed across 19 sections. New wording touches: Data sharing. Read the receipts below — this summary is automatic, not AI.",
+  "receipt": "You can tell when a third party is involved in your transactions, and we share customers' personal information related to those transactions with that third party.",
+  "receipt_side": "new",
+  "sideeye": 1,
+  "tags": [
+    "data-sharing"
+  ],
+  "summary_source": "radar",
+  "hunks": [
+    {
+      "kind": "changed",
+      "old": [
+        "# Amazon.com Privacy Notice",
+        "**Last updated: June 30, 2026.** View the prior version of this Privacy Notice.",
+        "We know that you care how information about you is used and shared, and we appreciate",
+        "your trust that we will do so carefully and sensibly. This Privacy Notice describes",
+        "how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your",
+        "personal information through Amazon products, services, stores, website and physical",
+        "locations, devices and applications that reference this Privacy Notice (together \"Amazon",
+        "Services\"). **By using Amazon Services, you are consenting to the practices described in this Privacy",
+        "Notice.**",
+        "*Please read our Additional State-Specific Privacy Disclosures and Consumer Health Data Privacy Disclosure for additional information about the processing of your personal data and your rights",
+        "under applicable U.S. state data privacy laws.*",
+        "## What Personal Information About Customers Does Amazon Collect?"
+      ],
+      "new": [
+        "**Last updated: December 31, 2026.** View the prior version of this Privacy Notice.",
+        "We know that you care how information about you is used and shared, and we appreciate your trust that we will do so carefully and sensibly. This Privacy Notice describes how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your personal information through Amazon products, services, stores, website and physical locations, devices and applications that reference this Privacy Notice (together \"Amazon Services\"). **By using Amazon Services, you are consenting to the practices described in this Privacy Notice.**",
+        "*Please read our Additional State-Specific Privacy Disclosures and Consumer Health Data Privacy Disclosure for additional information about the processing of your personal data and your rights under applicable U.S. state data privacy laws.*"
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Information You Give Us:** We receive and store any information you provide in relation to Amazon Services.",
+        "You can choose not to provide certain information, but then you might not be able",
+        "to take advantage of many of our Amazon Services.",
+        "- **Automatic Information:** We automatically collect and store certain types of information about your use of",
+        "Amazon Services, including information about your interaction with products, content,",
+        "and services available through Amazon Services. Like many websites, we use \"cookies\"",
+        "and other unique identifiers, and we obtain certain types of information when your",
+        "web browser or device accesses Amazon Services and other content served by or on behalf",
+        "of Amazon on other websites. Our physical stores may use cameras, computer vision,",
+        "sensors, and other technology to gather information about your activity in the store,",
+        "such as the products and services you interact with.",
+        "- **Information from Other Sources:** We might receive information about you from other sources. For example, our carriers",
+        "may provide us with updated delivery and address information, which we use to keep",
+        "our records current and make delivery of your future purchases easier.",
+        "## For What Purposes Does Amazon Use Your Personal Information?"
+      ],
+      "new": [
+        "- **Information You Give Us:** We receive and store any information you provide in relation to Amazon Services. You can choose not to provide certain information, but then you might not be able to take advantage of many of our Amazon Services.",
+        "- **Automatic Information:** We automatically collect and store certain types of information about your use of Amazon Services, including information about your interaction with products, content, and services available through Amazon Services. Like many websites, we use \"cookies\" and other unique identifiers, and we obtain certain types of information when your web browser or device accesses Amazon Services and other content served by or on behalf of Amazon on other websites. Our physical stores may use cameras, computer vision, sensors, and other technology to gather information about your activity in the store, such as the products and services you interact with.",
+        "- **Information from Other Sources:** We might receive information about you from other sources. For example, our carriers may provide us with updated delivery and address information, which we use to keep our records current and make delivery of your future purchases easier.",
+        "See examples of information we collect or receive."
+      ]
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Purchase and delivery of products and services.** We use your personal information to take and handle orders, deliver products and",
+        "services, process payments, and communicate with you about orders, products and services,",
+        "and promotional offers.",
+        "- **Provide, troubleshoot, and improve Amazon Services.** We use your personal information to provide functionality, analyze performance, fix",
+        "errors, and improve the usability and effectiveness of the Amazon Services. In so",
+        "doing, we use machine learning and artificial intelligence to support and enhance",
+        "the customer experience across our products and services. This includes using data",
+        "to develop or deploy our generative AI models and services. See our Generative AI Development Disclosure for more information.",
+        "- **Recommendations and personalization.** We use your personal information to recommend features, products, and services that",
+        "might be of interest to you, identify your preferences, and personalize your experience",
+        "with Amazon Services.",
+        "- **Provide voice, image and camera services.** When you use our voice, image and camera services, we use your voice input, images,",
+        "videos, and other personal information to respond to your requests, provide the requested",
+        "service to you, and improve our services. You can read more about Alexa, Echo Devices, and Your Privacy.",
+        "- **Comply with legal obligations.** In certain cases, we collect and use your personal information to comply with laws.",
+        "For instance, we collect from sellers information regarding place of establishment",
+        "and bank account information for identity verification and other purposes.",
+        "- **Communicate with you.** We use your personal information to communicate with you in relation to Amazon Services",
+        "via different channels (for example, by phone, email or chat).",
+        "- **Advertising.** We use your personal information to display interest-based ads for features, products,",
+        "and services that might be of interest to you. We do not use information that personally",
+        "identifies you to display interest-based ads. To learn more, please read our Interest-Based Ads notice.",
+        "- **Fraud Prevention and Credit Risks.** We use personal information to prevent and detect fraud and abuse in order to protect",
+        "the security of our customers, Amazon, and others. We may also use scoring methods",
+        "to assess and manage credit risks.",
+        "## What About Cookies and Other Identifiers?"
+      ],
+      "new": [
+        "- **Purchase and delivery of products and services.** We use your personal information to take and handle orders, deliver products and services, process payments, and communicate with you about orders, products and services, and promotional offers.",
+        "- **Provide, troubleshoot, and improve Amazon Services.** We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services. In so doing, we use machine learning and artificial intelligence to support and enhance the customer experience across our products and services. This includes using data to develop or deploy our generative AI models and services. See our Generative AI Development Disclosure for more information.",
+        "- **Recommendations and personalization.** We use your personal information to recommend features, products, and services that might be of interest to you, identify your preferences, and personalize your experience with Amazon Services.",
+        "- **Provide voice, image and camera services.** When you use our voice, image and camera services, we use your voice input, images, videos, and other personal information to respond to your requests, provide the requested service to you, and improve our services. You can read more about Alexa, Echo Devices, and Your Privacy.",
+        "- **Comply with legal obligations.** In certain cases, we collect and use your personal information to comply with laws. For instance, we collect from sellers information regarding place of establishment and bank account information for identity verification and other purposes.",
+        "- **Communicate with you.** We use your personal information to communicate with you in relation to Amazon Services via different channels (for example, by phone, email or chat).",
+        "- **Advertising.** We use your personal information to display interest-based ads for features, products, and services that might be of interest to you. We do not use information that personally identifies you to display interest-based ads. To learn more, please read our Interest-Based Ads notice.",
+        "- **Fraud Prevention and Credit Risks.** We use personal information to prevent and detect fraud and abuse in order to protect the security of our customers, Amazon, and others. We may also use scoring methods to assess and manage credit risks."
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## Does Amazon Share Your Personal Information?"
+      ],
+      "new": []
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- **Transactions involving Third Parties:** We make available to you services, products, applications, or skills provided by",
+        "third parties for use on or through Amazon Services. For example, you can order products",
+        "from third parties through our stores, download applications from third-party application",
+        "providers from our App Store, and enable third-party skills through our Alexa services.",
+        "We also offer services or sell product lines jointly with third-party businesses,",
+        "such as co-branded credit cards. You can tell when a third party is involved in your",
+        "transactions, and we share customers' personal information related to those transactions",
+        "with that third party.",
+        "- **Third-Party Service Providers:** We employ other companies and individuals to perform functions on our behalf. Examples",
+        "include fulfilling orders for products or services, delivering packages, sending postal",
+        "mail and email, removing repetitive information from customer lists, analyzing data,",
+        "providing marketing assistance, providing search results and links (including paid",
+        "listings and links), processing payments, transmitting content, scoring, assessing",
+        "and managing credit risk, and providing customer service. These third-party service",
+        "providers have access to personal information needed to perform their functions, but",
+        "may not use it for other purposes.",
+        "- **Business Transfers:** As we continue to develop our business, we might sell or buy other businesses or services.",
+        "In such transactions, customer information generally is one of the transferred business",
+        "assets but remains subject to the promises made in any pre-existing Privacy Notice",
+        "(unless, of course, the customer consents otherwise). Also, in the unlikely event",
+        "that Amazon.com, Inc. or substantially all of its assets are acquired, customer information",
+        "will of course be one of the transferred assets.",
+        "- **Protection of Amazon and Others:** We release account and other personal information when we believe release is appropriate",
+        "to comply with the law; enforce or apply our Conditions of Use and other agreements; or protect the rights, property, or safety of Amazon, our users,",
+        "or others. This includes exchanging information with other companies and organizations",
+        "for fraud protection and credit risk reduction."
+      ],
+      "new": [
+        "- **Transactions involving Third Parties:** We make available to you services, products, applications, or skills provided by third parties for use on or through Amazon Services. For example, you can order products from third parties through our stores, download applications from third-party application providers from our App Store, and enable third-party skills through our Alexa services. We also offer services or sell product lines jointly with third-party businesses, such as co-branded credit cards. You can tell when a third party is involved in your transactions, and we share customers' personal information related to those transactions with that third party.",
+        "- **Third-Party Service Providers:** We employ other companies and individuals to perform functions on our behalf. Examples include fulfilling orders for products or services, delivering packages, sending postal mail and email, removing repetitive information from customer lists, analyzing data, providing marketing assistance, providing search results and links (including paid listings and links), processing payments, transmitting content, scoring, assessing and managing credit risk, and providing customer service. These third-party service providers have access to personal information needed to perform their functions, but may not use it for other purposes.",
+        "- **Business Transfers:** As we continue to develop our business, we might sell or buy other businesses or services. In such transactions, customer information generally is one of the transferred business assets but remains subject to the promises made in any pre-existing Privacy Notice (unless, of course, the customer consents otherwise). Also, in the unlikely event that Amazon.com, Inc. or substantially all of its assets are acquired, customer information will of course be one of the transferred assets.",
+        "- **Protection of Amazon and Others:** We release account and other personal information when we believe release is appropriate to comply with the law; enforce or apply our Conditions of Use and other agreements; or protect the rights, property, or safety of Amazon, our users, or others. This includes exchanging information with other companies and organizations for fraud protection and credit risk reduction."
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## How Secure Is Information About Me?"
+      ],
+      "new": []
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "## What About Advertising?",
+        "- **Third-Party Advertisers and Links to Other Websites:** Amazon Services may include third-party advertising and links to other websites and",
+        "apps. Third-party advertising partners may collect information about you when you",
+        "interact with their content, advertising, and services. For more information about",
+        "third-party advertising at Amazon, including interest-based ads, please read our Interest-Based Ads notice. To adjust your advertising preferences, please visit Your Ads Privacy Choices.",
+        "- **Use of Third-Party Advertising Services:** We provide ad companies with information that allows them to serve you with more",
+        "useful and relevant Amazon ads and to measure their effectiveness. We never share",
+        "your name or other information that directly identifies you when we do this. Instead,",
+        "we use an advertising identifier like a cookie, a device identifier, or a code derived",
+        "from applying irreversible cryptography to other information like an email address.",
+        "For example, if you have already downloaded one of our apps, we will share your advertising",
+        "identifier and data about that event so that you will not be served an ad to download",
+        "the app again. While we do not share your specific shopping actions like purchases,",
+        "product views, or searches with ad companies, we may share an advertising identifier",
+        "and an estimate of the value of the ads they show you on our behalf so they can serve",
+        "you with more effective Amazon ads. Some ad companies also use this information to",
+        "serve you relevant ads from other advertisers. You can learn more about how to opt-out",
+        "of personalized advertising (such as cross-context behavioral advertising) by visiting",
+        "Your Ads Privacy Choices.",
+        "## What Information Can I Access in My Account?"
+      ],
+      "new": [
+        "- **Third-Party Advertisers and Links to Other Websites:** Amazon Services may include third-party advertising and links to other websites and apps. Third-party advertising partners may collect information about you when you interact with their content, advertising, and services. For more information about third-party advertising at Amazon, including interest-based ads, please read our Interest-Based Ads notice. To adjust your advertising preferences, please visit Your Ads Privacy Choices.",
+        "- **Use of Third-Party Advertising Services:** We provide ad companies with information that allows them to serve you with more useful and relevant Amazon ads and to measure their effectiveness. We never share your name or other information that directly identifies you when we do this. Instead, we use an advertising identifier like a cookie, a device identifier, or a code derived from applying irreversible cryptography to other information like an email address. For example, if you have already downloaded one of our apps, we will share your advertising identifier and data about that event so that you will not be served an ad to download the app again. While we do not share your specific shopping actions like purchases, product views, or searches with ad companies, we may share an advertising identifier and an estimate of the value of the ads they show you on our behalf so they can serve you with more effective Amazon ads. Some ad companies also use this information to serve you relevant ads from other advertisers. You can learn more about how to opt-out of personalized advertising (such as cross-context behavioral advertising) by visiting Your Ads Privacy Choices."
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## What Choices Do I Have?"
+      ],
+      "new": []
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "- Amazon offers several products and services that can be shared with others—for example, programs like Amazon Family, shared lists, or profiles you can create under your Amazon account. When you use these features, you may share information such as order history, video watch history, recommendations, and other account information with the other participants, who may also share such information with you. These features will typically provide options regarding your sharing preferences, or you may stop participating in these features at any time."
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## Are Children Allowed to Use Amazon Services?"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## EU-US Data Privacy Framework, UK Extension, and Swiss-US Data Privacy Framework"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## Conditions of Use, Notices, and Revisions"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "## Related Practices and Information",
+        "## Examples of Information Collected",
+        "**Information You Give Us When You Use Amazon Services**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "changed",
+      "old": [
+        "- provide information in your Seller Account , Kindle Direct Publishing account , Developer account , or any other account we make available that allows you to develop or offer software, goods, or services to Amazon customers;"
+      ],
+      "new": [
+        "- provide information in your Seller Account, Kindle Direct Publishing account, Developer account, or any other account we make available that allows you to develop or offer software, goods, or services to Amazon customers;"
+      ]
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**As a result of those actions, you might supply us with such information as:**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Automatic Information**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Information from Other Sources**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "removed",
+      "old": [
+        "**Information You Can Access**"
+      ],
+      "new": []
+    },
+    {
+      "kind": "added",
+      "old": [],
+      "new": [
+        "Was this information helpful?",
+        "Thank you for your feedback.",
+        "Thanks! While we're unable to respond directly to your feedback, we'll use this information to improve our online Help."
+      ]
+    }
+  ]
+}
